@@ -1,0 +1,77 @@
+VERSION "HIPBNYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYY/4/%%%/4/'%**4YYY///"
+
+
+NS_ : 
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+
+BS_:
+
+BU_: ABS DSB ECU SKS PMP
+
+
+BO_ 608 ABS_0x260: 8 ABS
+ SG_ FrWhSpeed_ABS : 7|16@0+ (0.01,0) [0|655] "km/h" Vector__XXX
+ SG_ ReWhSpeed_ABS : 23|16@0+ (0.01,0) [0|655] "km/h" Vector__XXX
+
+BO_ 609 ABS_0x261: 8 ABS
+ SG_ Level_ABS : 7|8@0+ (1,0) [1|4] "" Vector__XXX
+
+BO_ 1424 DSB_0x590: 8 DSB
+ SG_ AmbientTemp_DSB : 47|8@0+ (1,-20) [0|212] "1 DEGC" Vector__XXX
+ SG_ BatteryMeter_DSB : 55|8@0+ (0.1,0) [0|25.5] "V" Vector__XXX
+
+BO_ 544 DSB_0x220: 8 DSB
+ SG_ Odo_DSB : 7|24@0+ (1,0) [0|1.67772e+007] "km" Vector__XXX
+ SG_ ActivePage_DSB : 39|8@0+ (1,0) [0|255] "" Vector__XXX
+
+BO_ 546 DSB_0x222: 8 DSB
+ SG_ FuelRangeLevel_DSB : 7|16@0+ (1,0) [0|2047] "km" Vector__XXX
+ SG_ TempAir_DSB : 23|8@0+ (1,-40) [-40|215] " C" Vector__XXX
+ SG_ UnitDistance : 63|8@0+ (1,0) [0|1] "" Vector__XXX
+
+BO_ 560 DSB_0x230: 8 DSB
+ SG_ ABSLevelSet_DSB : 7|8@0+ (1,0) [0|15] "" Vector__XXX
+
+BO_ 768 DSB_0x300: 8 DSB
+ SG_ DoJoy_CMD : 31|8@0+ (1,0) [0|1] "" Vector__XXX
+
+BO_ 1417 DSB_0x589: 8 DSB
+ SG_ TotalOdometer_DSB : 7|24@0+ (1,0) [0|1.67772e+007] "km" Vector__XXX
+ SG_ ClockMinutes_DSB : 47|8@0+ (1,0) [0|59] "1 minutes" Vector__XXX
+ SG_ ClockHour_DSB : 55|8@0+ (1,0) [0|23] "1 hour" Vector__XXX
+
+BO_ 288 ECU_0x120: 8 ECU
+ SG_ RPM : 15|16@0+ (1,0) [0|65534] "rpm" Vector__XXX
+ SG_ ThrottlePercent : 31|8@0+ (1,0) [0|100] "%" Vector__XXX
+ SG_ TiltSensorStatus : 7|8@0+ (1,0) [0|1] "" Vector__XXX
+
+BO_ 304 ECU_0x130: 8 ECU
+ SG_ FuelConsumption : 31|8@0+ (0.05,0) [12.5|12.5] "l/h" Vector__XXX
+ SG_ ASRInfo : 63|8@0+ (1,0) [0|2] "" Vector__XXX
+
+BO_ 512 ECU_0x200: 8 ECU
+ SG_ IdVehModel : 23|8@0+ (1,0) [131|131] "" Vector__XXX
+ SG_ TracLevel : 39|8@0+ (1,0) [0|2] "" Vector__XXX
+
+BO_ 384 ECU_0x180: 8 ECU
+ SG_ TH2OC : 23|8@0+ (1,-40) [-40|214] "C" Vector__XXX
+ SG_ VBATC : 39|8@0+ (0.1,0) [0|25.4] "V" Vector__XXX

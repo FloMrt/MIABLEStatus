@@ -1,0 +1,119 @@
+VERSION ""
+
+
+NS_ :
+    NS_DESC_
+    CM_
+    BA_DEF_
+    BA_
+    VAL_
+    CAT_DEF_
+    CAT_
+    FILTER
+    BA_DEF_DEF_
+    EV_DATA_
+    ENVVAR_DATA_
+    SGTYPE_
+    SGTYPE_VAL_
+    BA_DEF_SGTYPE_
+    BA_SGTYPE_
+    SIG_TYPE_REF_
+    VAL_TABLE_
+    SIG_GROUP_
+    SIG_VALTYPE_
+    SIGTYPE_VALTYPE_
+    BO_TX_BU_
+    BA_DEF_REL_
+    BA_REL_
+    BA_DEF_DEF_REL_
+    BU_SG_REL_
+    BU_EV_REL_
+    BU_BO_REL_
+    SG_MUL_VAL_
+
+BS_:
+
+BU_: ECUMOT
+
+BO_ 546 DSB_0x222: 8 Vector__XXX
+ SG_ FuelLevel_DSB : 7|4@0+ (1,0) [0|0] ""  Vector__XXX
+ SG_ FuelRange_DSB : 2|11@0+ (1,0) [0|0] ""  Vector__XXX
+ SG_ TempAir_DSB : 23|8@0+ (1,-40) [-40|215] "C"  Vector__XXX
+ SG_ UnitDistance_DSB : 56|1@0+ (1,0) [0|0] "" Vector__XXX
+ SG_ UnitTemp_DSB : 57|1@0+ (1,0) [0|0] "" Vector__XXX
+ SG_ UnitPress_DSB : 58|1@0+ (1,0) [0|0] "" Vector__XXX
+ SG_ UnitFuel_DSB : 60|2@0+ (1,0) [0|0] "" Vector__XXX
+
+BO_ 544 DSB1: 8 DSB
+ SG_ OilAlarmSt_DSB : 52|1@0+ (1,0) [0|1] ""  Vector__XXX
+ SG_ DSB_FuelReserve : 52|1@0+ (1,0) [0|1] ""  Vector__XXX
+ SG_ DSB_Odometer : 7|24@0+ (1,0) [0|16777215] "km"  Vector__XXX
+ SG_ ActivePage_DSB : 39|8@0+ (1,0) [0|0] ""  Vector__XXX
+
+BO_ 260 ECU_0x104: 8 ECU
+ SG_ TRACLEVEL : 7|4@0+ (1,0) [0|15] ""  Vector__XXX
+ SG_ WHELEVEL : 3|4@0+ (1,0) [0|15] ""  Vector__XXX
+ SG_ APRC_STATO : 9|2@0+ (1,0) [0|3] ""  Vector__XXX
+ SG_ EngMap : 23|4@0+ (1,0) [0|4] ""  Vector__XXX
+ SG_ EngBrakeMap : 19|4@0+ (1,0) [0|0] "" Vector__XXX
+
+BO_ 262 ECU_0x106: 8 ECU
+ SG_ MaxEngTorque : 7|16@0- (0.1,0) [-300|1000] "Nm"  Vector__XXX
+ SG_ CMELS : 39|16@0- (0.1,0) [-300|1000] "Nm"  Vector__XXX
+
+BO_ 512 MIU_0x200: 8 MIU
+ SG_ PowerLimit : 31|8@0+ (1,0) [0|3] ""  DSB
+
+BO_ 276 ECU_0x114: 8 ECU
+ SG_ TC_SLIP_LP : 31|16@0- (0.1,0) [0|0] "%"  Vector__XXX
+
+BO_ 512 ECU2: 8 Vector__XXX
+ SG_ battery_voltage_shiver : 15|8@0+ (0.1,0) [0|0] "" Vector__XXX
+ SG_ battery_voltage : 47|8@0+ (0.1,0) [0|0] "" Vector__XXX
+ SG_ TH2OC : 7|8@0+ (1,-40) [-40|215] "C"  Vector__XXX
+ 
+BO_ 630 IMU_0x276: 8 IMU
+ SG_ AccX_IMUC : 0|12@1+ (0.00254,-5.20192) [-5.20192|5.19938] "g"  Vector__XXX
+
+BO_ 608 ABS1: 8 Vector__XXX
+ SG_ WHEEL_SPEED_REAR : 23|16@0+ (0.01,0) [0|0] "" Vector__XXX
+ SG_ front_speed : 7|16@0+ (0.01,0) [0|0] "" Vector__XXX
+
+BO_ 609 ABS2: 8 Vector__XXX
+ SG_ ABSmap : 7|4@0+ (1,0) [0|0] "" Vector__XXX
+ SG_ PressureFront : 15|16@0- (0.0153,0) [-41.9985|425.003] "Bar"  Vector__XXX
+
+BO_ 258 ECU_102: 8 ECU
+ SG_ TIPOVSW : 12|1@0+ (1,0) [0|0] ""  Vector__XXX
+ 
+BO_ 256 ECU1: 8 ECUMOT
+ SG_ consumometro : 23|8@0+ (0.2,0) [0|0] "" Vector__XXX
+ SG_ engine_speed : 31|16@0+ (1,0) [0|0] "" Vector__XXX
+ SG_ MIL : 43|2@0+ (1,0) [0|0] "" Vector__XXX
+ SG_ sensore_folle : 7|4@0+ (1,0) [0|0] "" Vector__XXX
+ SG_ URGENT_Service : 47|2@0+ (1,0) [0|1] ""  Vector__XXX
+
+BO_ 1537 PMP1: 8 Vector__XXX
+ SG_ GAS : 7|8@0+ (1,0) [0|0] "" Vector__XXX
+ SG_ WHEELRATIO : 55|16@0+ (0.001,0) [0|0] "" Vector__XXX
+
+BO_ 1792 macaddress: 8 Vector__XXX
+ SG_ B0 : 7|8@0+ (1,0) [0|0] "" Vector__XXX
+ SG_ B1 : 15|8@0+ (1,0) [0|0] "" Vector__XXX
+ SG_ B2 : 23|8@0+ (1,0) [0|0] "" Vector__XXX
+ SG_ B3 : 31|8@0+ (1,0) [0|0] "" Vector__XXX
+ SG_ B4 : 39|8@0+ (1,0) [0|0] "" Vector__XXX
+ SG_ B5 : 47|8@0+ (1,0) [0|0] "" Vector__XXX
+ SG_ B6 : 55|8@0+ (1,0) [0|0] "" Vector__XXX
+ SG_ B7 : 63|8@0+ (1,0) [0|0] "" Vector__XXX
+
+BO_ 628 IMU_0x274: 8 IMU
+ SG_ RollAngle_IMUC : 0|16@1+ (0.00549316,-180) [-180|179.994] "a"  Vector__XXX
+
+BO_ 1793 button: 8 Vector__XXX
+ SG_ up_short : 0|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ down_short : 14|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ center_long : 7|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ up_long : 1|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ down_long : 15|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ center_short : 32|8@1+ (1,0) [0|0] "" Vector__XXX

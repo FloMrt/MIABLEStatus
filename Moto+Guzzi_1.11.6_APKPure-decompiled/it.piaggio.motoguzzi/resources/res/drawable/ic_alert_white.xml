@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:height="32dp"
+    android:width="32dp"
+    android:viewportWidth="67"
+    android:viewportHeight="67">
+    <path
+        android:fillColor="#ffffff"
+        android:pathData="M30 50V30h6.6v20H30z M33.3 0c9.2 0 17 3.3 23.5 9.8c6.5 6.5 9.8 14.3 9.8 23.5s-3.3 17-9.8 23.5 c-6.5 6.5-14.3 9.8-23.5 9.8s-17-3.3-23.5-9.8S0 42.4 0 33.3s3.3-17 9.8-23.5C16.3 3.3 24.1 0 33.3 0z M33.3 60 c7.3 0 13.6-2.6 18.8-7.9c5.3-5.3 7.9-11.5 7.9-18.8s-2.6-13.6-7.9-18.8c-5.3-5.3-11.5-7.9-18.8-7.9s-13.6 2.6-18.8 7.9 C9.2 19.7 6.6 26 6.6 33.3s2.6 13.6 7.9 18.8C19.7 57.4 26 60 33.3 60z M30 23.3v-6.7h6.6v6.7H30z"/>
+</vector>

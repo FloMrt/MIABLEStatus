@@ -1,0 +1,35 @@
+package com.here.sdk.search;
+
+/* JADX INFO: loaded from: classes4.dex */
+public enum SearchError {
+    AUTHENTICATION_FAILED(1),
+    MAX_ITEMS_OUT_OF_RANGE(2),
+    PARSING_ERROR(3),
+    NO_RESULTS_FOUND(4),
+    HTTP_ERROR(5),
+    SERVER_UNREACHABLE(6),
+    FORBIDDEN(7),
+    EXCEEDED_USAGE_LIMIT(8),
+    OPERATION_FAILED(9),
+    OPERATION_CANCELLED(10),
+    TIMED_OUT(11),
+    OFFLINE(12),
+    QUERY_TOO_LONG(13),
+    FILTER_TOO_LONG(14),
+    PROXY_AUTHENTICATION_FAILED(15),
+    PROXY_SERVER_UNREACHABLE(16),
+    QUERY_EMPTY(17),
+    INVALID_AREA(18),
+    FILTER_EMPTY(19),
+    INVALID_CORRIDOR_POLYLINE(20),
+    INVALID_URL(21),
+    INVALID_CUSTOM_OPTION_FORMAT(22),
+    INVALID_TRUCK_CLASS(23),
+    BAD_REQUEST(24);
+
+    public final int value;
+
+    SearchError(int i) {
+        this.value = i;
+    }
+}

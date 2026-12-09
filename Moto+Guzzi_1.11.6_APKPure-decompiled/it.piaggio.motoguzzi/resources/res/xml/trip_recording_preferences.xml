@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.preference.PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.preference.SwitchPreferenceCompat
+        app:defaultValue="@bool/KEY_PREF_TRIP_RECORDING_default"
+        app:iconSpaceReserved="false"
+        app:key="@string/KEY_PREF_TRIP_RECORDING"
+        app:singleLineTitle="false"
+        app:title="@string/settings_user_trip_recording"/>
+    <com.piaggio.bike.ui.settings.PreferenceLongSummary app:summary="@string/settings_user_trip_recording_summary"/>
+</androidx.preference.PreferenceScreen>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="?attr/selectableItemBackground"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingHorizontal="@dimen/dimen24dp"
+    android:paddingVertical="@dimen/dimen16dp">
+    <TextView
+        android:textColor="@color/white"
+        android:gravity="center"
+        android:id="@+id/tv_no"
+        android:background="@drawable/background_import_route_waypoint_no"
+        android:layout_width="@dimen/dimen24dp"
+        android:layout_height="@dimen/dimen24dp"
+        android:includeFontPadding="false"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        style="@style/TextView.Small"/>
+    <TextView
+        android:textColor="@color/black"
+        android:id="@+id/tv_name"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:includeFontPadding="false"
+        android:layout_marginStart="@dimen/dimen12dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/tv_no"
+        app:layout_constraintTop_toTopOf="@+id/tv_no"
+        style="@style/TextView.Medium.Medium"/>
+    <TextView
+        android:textColor="@color/black"
+        android:id="@+id/tv_coordinate"
+        android:layout_width="@dimen/dimen0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dimen4dp"
+        app:layout_constraintStart_toStartOf="@+id/tv_name"
+        app:layout_constraintTop_toBottomOf="@+id/tv_name"
+        style="@style/TextView.Medium"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

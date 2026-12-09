@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="horizontal"
+    android:id="@+id/navigator_bottom_sheet"
+    android:padding="@dimen/padding_m"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:weightSum="3"
+    app:behavior_hideable="true"
+    app:layout_behavior="com.google.android.material.bottomsheet.BottomSheetBehavior">
+    <TextView
+        android:gravity="center"
+        android:id="@+id/firstButton"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="@string/home_bottom_sheet_navigator_button"
+        android:drawablePadding="@dimen/padding_s"
+        android:layout_weight="1"/>
+    <TextView
+        android:gravity="center"
+        android:id="@+id/secondButton"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="@string/home_bottom_sheet_livetracking_button"
+        android:drawablePadding="@dimen/padding_s"
+        android:layout_weight="1"/>
+    <TextView
+        android:gravity="center"
+        android:id="@+id/thirdButton"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="@string/home_bottom_sheet_devices_button"
+        android:drawablePadding="@dimen/padding_s"
+        android:layout_weight="1"/>
+</LinearLayout>

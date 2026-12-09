@@ -1,0 +1,20 @@
+[
+    {
+        "id": 420,
+        "image_asset_key": "sos_tutorial_01",
+        "title_key": "sos_tutorial_page_1_title",
+        "content_key": "sos_tutorial_page_1_content"
+    },
+    {
+        "id": 418,
+        "image_asset_key": "sos_tutorial_02",
+        "title_key": "sos_tutorial_page_2_title",
+        "content_key": "sos_tutorial_page_2_content"
+    },
+    {
+        "id": 419,
+        "image_asset_key": "sos_tutorial_03",
+        "title_key": "sos_tutorial_page_3_title",
+        "content_key": "sos_tutorial_page_3_content"
+    }
+]

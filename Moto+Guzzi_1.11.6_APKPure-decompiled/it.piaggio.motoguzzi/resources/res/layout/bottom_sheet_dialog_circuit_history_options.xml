@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    app:behavior_hideable="true"
+    app:layout_behavior="com.google.android.material.bottomsheet.BottomSheetBehavior">
+    <TextView
+        android:gravity="center"
+        android:id="@+id/tvSortDate"
+        android:padding="@dimen/dimen16dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/cxc_sort_by_date"
+        style="@style/TextView.XLarge"/>
+    <TextView
+        android:gravity="center"
+        android:id="@+id/tvSortLapTime"
+        android:padding="@dimen/dimen16dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/cxc_sort_by_best_time"
+        style="@style/TextView.XLarge"/>
+    <TextView
+        android:gravity="center"
+        android:id="@+id/tvCancel"
+        android:padding="@dimen/dimen16dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/cancel"
+        style="@style/TextView.XLarge"/>
+</LinearLayout>

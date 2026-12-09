@@ -1,0 +1,37 @@
+package com.here.sdk.navigation;
+
+import java.util.Objects;
+
+/* JADX INFO: loaded from: classes4.dex */
+public final class SafetyCameraWarning {
+    public double distanceToCameraInMeters;
+    public DistanceType distanceType;
+    public double speedLimitInMetersPerSecond;
+    public SafetyCameraType type;
+
+    public SafetyCameraWarning(double d, double d2, SafetyCameraType safetyCameraType, DistanceType distanceType) {
+        this.distanceToCameraInMeters = d;
+        this.speedLimitInMetersPerSecond = d2;
+        this.type = safetyCameraType;
+        this.distanceType = distanceType;
+    }
+
+    public boolean equals(Object obj) {
+        if (obj == this) {
+            return true;
+        }
+        if (!(obj instanceof SafetyCameraWarning)) {
+            return false;
+        }
+        SafetyCameraWarning safetyCameraWarning = (SafetyCameraWarning) obj;
+        return Double.compare(this.distanceToCameraInMeters, safetyCameraWarning.distanceToCameraInMeters) == 0 && Double.compare(this.speedLimitInMetersPerSecond, safetyCameraWarning.speedLimitInMetersPerSecond) == 0 && Objects.equals(this.type, safetyCameraWarning.type) && Objects.equals(this.distanceType, safetyCameraWarning.distanceType);
+    }
+
+    public int hashCode() {
+        int iDoubleToLongBits = (((217 + ((int) (Double.doubleToLongBits(this.distanceToCameraInMeters) ^ (Double.doubleToLongBits(this.distanceToCameraInMeters) >>> 32)))) * 31) + ((int) (Double.doubleToLongBits(this.speedLimitInMetersPerSecond) ^ (Double.doubleToLongBits(this.speedLimitInMetersPerSecond) >>> 32)))) * 31;
+        SafetyCameraType safetyCameraType = this.type;
+        int iHashCode = (iDoubleToLongBits + (safetyCameraType != null ? safetyCameraType.hashCode() : 0)) * 31;
+        DistanceType distanceType = this.distanceType;
+        return iHashCode + (distanceType != null ? distanceType.hashCode() : 0);
+    }
+}

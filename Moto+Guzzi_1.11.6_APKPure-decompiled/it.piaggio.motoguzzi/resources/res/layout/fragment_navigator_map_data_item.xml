@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="?attr/selectableItemBackground"
+    android:padding="@dimen/padding_s"
+    android:focusable="true"
+    android:clickable="true"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+    <TextView
+        android:textAppearance="?attr/textAppearanceListItem"
+        android:gravity="center_vertical"
+        android:id="@+id/mapDataItemTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentTop="true"
+        android:layout_toStartOf="@+id/mapDataItemActionButton"/>
+    <TextView
+        android:textAppearance="?attr/textAppearanceListItem"
+        android:gravity="center_vertical"
+        android:id="@+id/mapDataItemDescription"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/margin_xs"
+        android:layout_below="@+id/mapDataItemTitle"
+        android:layout_toStartOf="@+id/mapDataItemActionButton"
+        style="@style/TextView.Small"/>
+    <ImageView
+        android:id="@+id/mapDataItemActionButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="0x7f080131"
+        android:layout_centerVertical="true"
+        android:layout_alignParentEnd="true"/>
+</RelativeLayout>

@@ -1,0 +1,18 @@
+package com.here.sdk.transport;
+
+/* JADX INFO: loaded from: classes4.dex */
+public enum VehicleType {
+    CAR(0),
+    TRUCK(1),
+    BICYCLE(2),
+    BUS(3),
+    MOTORCYCLE(4),
+    SCOOTER(5),
+    PRIVATE_BUS(6);
+
+    public final int value;
+
+    VehicleType(int i) {
+        this.value = i;
+    }
+}

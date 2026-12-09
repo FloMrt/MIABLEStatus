@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.preference.PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <SwitchPreferenceCompat
+        app:defaultValue="@bool/KEY_PREF_SECURE_DRIVING_default"
+        app:iconSpaceReserved="false"
+        app:key="@string/KEY_PREF_SECURE_DRIVING"
+        app:singleLineTitle="false"
+        app:title="@string/settings_user_secure_driving"/>
+    <com.piaggio.bike.ui.settings.PreferenceLongSummary app:summary="@string/settings_user_secure_driving_summary"/>
+</androidx.preference.PreferenceScreen>

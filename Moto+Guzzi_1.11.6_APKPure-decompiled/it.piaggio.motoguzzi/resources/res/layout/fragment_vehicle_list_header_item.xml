@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="@dimen/padding_m"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <TextView
+        android:gravity="center"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/vehicle_list_header"
+        android:drawablePadding="@dimen/padding_s"
+        android:drawableStart="0x7f0801ec"
+        style="@style/TextView.Medium"/>
+    <TextView
+        android:id="@+id/vehicleListHeaderItemTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/margin_m"
+        android:text="@string/vehicle_list_header_title"
+        style="@style/TextView.XXLarge.Bold"/>
+    <TextView
+        android:id="@+id/vehicleListHeaderItemSubtitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/margin_m"
+        android:text="@string/vehicle_list_header_subtitle"
+        style="@style/TextView.Medium"/>
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/vehicleListHeaderAddButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/margin_s"
+        android:text="@string/vehicle_list_header_add_new_vehicle_button"
+        style="?attr/vehicleNewVehicleButtonStyle"/>
+</LinearLayout>

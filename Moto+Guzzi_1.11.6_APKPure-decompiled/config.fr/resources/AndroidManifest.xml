@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    android:versionCode="10242124"
+    android:splitTypes=""
+    package="it.piaggio.motoguzzi"
+    split="config.fr">
+    <application
+        android:hasCode="false"
+        android:extractNativeLibs="false">
+        <meta-data
+            android:name="com.android.vending.derived.apk.id"
+            android:value="2"/>
+    </application>
+</manifest>

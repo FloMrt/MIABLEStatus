@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:left="@dimen/dimen3dp"
+        android:top="@dimen/dimen3dp"
+        android:right="@dimen/dimen3dp"
+        android:bottom="@dimen/dimen3dp">
+        <shape android:shape="oval">
+            <solid android:color="@color/white"/>
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="oval">
+            <size
+                android:height="@dimen/dimen12dp"
+                android:width="@dimen/dimen12dp"/>
+            <stroke
+                android:width="1.5dp"
+                android:color="@color/white"/>
+        </shape>
+    </item>
+</layer-list>

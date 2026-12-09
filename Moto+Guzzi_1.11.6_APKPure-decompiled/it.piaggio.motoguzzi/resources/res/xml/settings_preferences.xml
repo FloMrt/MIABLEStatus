@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.preference.PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <PreferenceCategory
+        app:iconSpaceReserved="false"
+        app:title="@string/settings_header">
+        <Preference
+            app:iconSpaceReserved="false"
+            app:key="@string/KEY_PREF_BACKGROUND_ENERGY_POWER_SETTINGS"
+            app:title="@string/navigator_settings_other_background_settings"/>
+        <Preference
+            app:iconSpaceReserved="false"
+            app:key="@string/KEY_PREF_USER_PREFERENCES"
+            app:title="@string/settings_user_preferences"/>
+        <Preference
+            app:iconSpaceReserved="false"
+            app:key="@string/KEY_PREF_NOTIFICATIONS"
+            app:title="@string/settings_notifications"/>
+        <Preference
+            app:iconSpaceReserved="false"
+            app:key="@string/KEY_PREF_USER_MANUAL"
+            app:title="@string/settings_user_manual"/>
+        <Preference
+            app:iconSpaceReserved="false"
+            app:key="@string/KEY_PREF_CBC_MANUAL"
+            app:title="@string/settings_cbc_manual"/>
+        <Preference
+            app:iconSpaceReserved="false"
+            app:key="@string/KEY_PREF_VEHICLE_BACKUP"
+            app:title="@string/settings_vehicle_backup"/>
+        <Preference
+            app:iconSpaceReserved="false"
+            app:key="@string/KEY_PREF_VEHICLE_INFO"
+            app:title="@string/settings_vehicle_info"/>
+    </PreferenceCategory>
+</androidx.preference.PreferenceScreen>

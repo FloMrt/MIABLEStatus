@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView
+        android:id="@+id/icon"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:scaleType="centerInside"
+        android:layout_weight="1"/>
+    <TextView
+        android:id="@+id/title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:lines="1"
+        android:textAlignment="center"
+        app:autoSizeMinTextSize="@dimen/text_size_sp_xs"
+        app:autoSizeStepGranularity="2dp"
+        app:autoSizeTextType="uniform"
+        style="@style/TextView.Small"/>
+</merge>

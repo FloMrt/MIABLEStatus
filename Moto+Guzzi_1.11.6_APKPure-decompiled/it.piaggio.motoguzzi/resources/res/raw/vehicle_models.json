@@ -1,0 +1,118 @@
+[
+  {
+    "id": 8,
+    "model_id": "v100_stelvio",
+    "model_family": "Motoguzzi",
+    "model_name": "Moto Guzzi Stelvio",
+    "engine_size": "1042",
+    "engine_size_unit": "cc",
+    "navigator": true,
+    "navi_commands": true,
+    "dbc_filename": "v100_stelvio",
+    "display_handle_devices": true
+  },
+  {
+    "id": 10,
+    "model_id": "v7_stone_e5",
+    "model_family": "Motoguzzi",
+    "model_name": "Moto Guzzi V7 E5+",
+    "engine_size": "853",
+    "engine_size_unit": "cc",
+    "navigator": false,
+    "dbc_filename": "v7",
+    "display_handle_devices": true
+  },
+  {
+    "id": 4,
+    "model_id": "v7_euro4",
+    "model_family": "Motoguzzi",
+    "model_name": "Moto Guzzi V7III Euro4",
+    "engine_size": "744",
+    "engine_size_unit": "cc",
+    "navigator": false,
+    "dbc_filename": "v7",
+    "display_handle_devices": false
+  },
+  {
+    "id": 3,
+    "model_id": "v7_special",
+    "model_family": "Motoguzzi",
+    "model_name": "Moto Guzzi V7 Special",
+    "engine_size": "853",
+    "engine_size_unit": "cc",
+    "navigator": false,
+    "dbc_filename": "v7",
+    "display_handle_devices": false
+  },
+  {
+    "id": 2,
+    "model_id": "v7_stone",
+    "model_family": "Motoguzzi",
+    "model_name": "Moto Guzzi V7 Stone",
+    "engine_size": "853",
+    "engine_size_unit": "cc",
+    "navigator": false,
+    "dbc_filename": "v7",
+    "display_handle_devices": true
+  },
+  {
+    "id": 9,
+    "model_id": "mg_v85_2023",
+    "model_family": "Motoguzzi",
+    "model_name": "Moto Guzzi V85 My 2024",
+    "engine_size": "853",
+    "engine_size_unit": "cc",
+    "navigator": true,
+    "is_pmp3": true,
+    "navi_commands": true,
+    "dbc_filename": "v85_euro5_plus",
+    "feature_bitmask": 1,
+    "display_handle_devices": false
+  },
+  {
+    "id": 1,
+    "model_id": "mg_v85",
+    "model_family": "Motoguzzi",
+    "model_name": "Moto Guzzi V85 TT",
+    "engine_size": "853",
+    "engine_size_unit": "cc",
+    "navigator": true,
+    "handlebar_navi": true,
+    "dbc_filename": "motoguzzi_v85",
+    "display_handle_devices": true
+  },
+  {
+    "id": 5,
+    "model_id": "v9_euro4",
+    "model_family": "Motoguzzi",
+    "model_name": "Moto Guzzi V9 Euro4",
+    "engine_size": "853",
+    "engine_size_unit": "cc",
+    "navigator": false,
+    "dbc_filename": "v7",
+    "display_handle_devices": false
+  },
+  {
+    "id": 6,
+    "model_id": "v9_euro5",
+    "model_family": "Motoguzzi",
+    "model_name": "Moto Guzzi V9 Euro5",
+    "engine_size": "853",
+    "engine_size_unit": "cc",
+    "navigator": false,
+    "dbc_filename": "v7",
+    "display_handle_devices": true
+  },
+  {
+    "id": 7,
+    "model_id": "v100",
+    "model_family": "Motoguzzi",
+    "model_name": "V100 Mandello",
+    "engine_size": "1042",
+    "engine_size_unit": "cc",
+    "navigator": true,
+    "navi_commands": true,
+    "dbc_filename": "aprilia_rs_660",
+    "display_handle_devices": true
+  }
+]

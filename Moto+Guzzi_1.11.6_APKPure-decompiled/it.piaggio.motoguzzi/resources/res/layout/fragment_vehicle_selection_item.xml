@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/vehicle_selection_text_view"
+    android:background="?attr/selectableItemBackground"
+    android:padding="@dimen/padding_s"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    style="@style/TextView.Large"/>

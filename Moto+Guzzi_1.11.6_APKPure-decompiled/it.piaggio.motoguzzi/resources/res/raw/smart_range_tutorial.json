@@ -1,0 +1,20 @@
+[
+    {
+        "id": 600,
+        "image_asset_key": "smart_range_intro_1",
+        "title_key": "tutorial_smart_range_intro_1_title",
+        "content_key": "tutorial_smart_range_intro_1_desc"
+    },
+    {
+        "id": 601,
+        "image_asset_key": "smart_range_intro_2",
+        "title_key": "tutorial_smart_range_intro_2_title",
+        "content_key": "tutorial_smart_range_intro_2_desc"
+    },
+    {
+        "id": 602,
+        "image_asset_key": "smart_range_intro_3",
+        "title_key": "tutorial_smart_range_intro_3_title",
+        "content_key": "tutorial_smart_range_intro_3_desc"
+    }
+]

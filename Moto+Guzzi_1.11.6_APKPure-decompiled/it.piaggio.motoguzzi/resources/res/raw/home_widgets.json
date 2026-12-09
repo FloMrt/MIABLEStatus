@@ -1,0 +1,86 @@
+[
+  {
+    "id": 130,
+    "widget_type": "welcome",
+    "weight": 80,
+    "app_state": [
+      "GUEST"
+    ]
+  },
+  {
+    "id": 131,
+    "widget_type": "connect",
+    "weight": 70,
+    "app_state": [
+      "AUTHENTICATED"
+    ]
+  },
+  {
+    "id": 132,
+    "widget_type": "findMyBike",
+    "weight": 80,
+    "app_state": [
+      "VEHICLE_ASSOCIATED"
+    ]
+  },
+  {
+    "id": 137,
+    "widget_type": "lockUnlock",
+    "weight": 80,
+    "app_state": [
+      "VEHICLE_ASSOCIATED",
+      "VEHICLE_CONNECTED"
+    ]
+  },
+  {
+    "id": 133,
+    "widget_type": "navigator",
+    "weight": 80,
+    "app_state": [
+      "VEHICLE_ASSOCIATED",
+      "VEHICLE_CONNECTED"
+    ]
+  },
+  {
+    "id": 135,
+    "widget_type": "dealerLocator",
+    "weight": 40,
+    "app_state": [
+      "GUEST",
+      "AUTHENTICATED",
+      "VEHICLE_ASSOCIATED",
+      "VEHICLE_CONNECTED"
+    ]
+  },
+  {
+    "id": 136,
+    "widget_type": "reminders",
+    "weight": 90,
+    "app_state": [
+      "AUTHENTICATED",
+      "VEHICLE_ASSOCIATED"
+    ]
+  },
+  {
+    "id": 137,
+    "widget_type": "link2",
+    "weight": 80,
+    "app_state": [
+      "GUEST",
+      "AUTHENTICATED",
+      "VEHICLE_ASSOCIATED",
+      "VEHICLE_CONNECTED"
+    ]
+  },
+  {
+    "id": 138,
+    "widget_type": "link1",
+    "weight": 80,
+    "app_state": [
+      "GUEST",
+      "AUTHENTICATED",
+      "VEHICLE_ASSOCIATED",
+      "VEHICLE_CONNECTED"
+    ]
+  }
+]

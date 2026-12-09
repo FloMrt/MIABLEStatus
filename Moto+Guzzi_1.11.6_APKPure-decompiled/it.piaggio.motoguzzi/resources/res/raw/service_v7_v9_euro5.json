@@ -1,0 +1,1556 @@
+[
+  {
+    "id": "1500",
+    "title": "1500",
+    "operations": [
+      {
+        "id": "anello_o_ring_coperchio_filtro_olio",
+        "title": "Anello O-Ring coperchio filtro olio",
+        "type": "R",
+        "notes_id": ""
+      },
+      {
+        "id": "anello_o_ring_tappo_carico_olio_motore",
+        "title": "Anello O-Ring tappo carico olio motore",
+        "type": "I",
+        "notes_id": ""
+      },
+      {
+        "id": "cuscinetti_di_sterzo_e_gioco_sterzo",
+        "title": "Cuscinetti di sterzo e gioco sterzo",
+        "type": "I",
+        "notes_id": ""
+      },
+      {
+        "id": "diagnosi_con_strumento",
+        "title": "Diagnosi con strumento",
+        "type": "I",
+        "notes_id": ""
+      },
+      {
+        "id": "dischi_freni_usura_pastiglie",
+        "title": "Dischi freni-Usura pastiglie",
+        "type": "I",
+        "notes_id": "notes_6"
+      },
+      {
+        "id": "filtro_olio_motore",
+        "title": "Filtro olio motore",
+        "type": "R",
+        "notes_id": ""
+      },
+      {
+        "id": "funzionamento_generale_del_veicolo",
+        "title": "Funzionamento generale del veicolo",
+        "type": "I",
+        "notes_id": ""
+      },
+      {
+        "id": "gioco_valvole",
+        "title": "Gioco valvole",
+        "type": "A",
+        "notes_id": ""
+      },
+      {
+        "id": "guarnizione_coperchio_testa",
+        "title": "Guarnizione coperchio testa",
+        "type": "I",
+        "notes_id": ""
+      },
+      {
+        "id": "guarnizione_in_alluminio_tappo_scarico_olio_motore",
+        "title": "Guarnizione in alluminio tappo scarico olio motore",
+        "type": "R",
+        "notes_id": "notes_9"
+      },
+      {
+        "id": "guarnizione_vite_fissaggio_filtro_olio_motore",
+        "title": "Guarnizione vite fissaggio filtro olio motore",
+        "type": "R",
+        "notes_id": ""
+      },
+      {
+        "id": "impianti_frenanti",
+        "title": "Impianti frenanti",
+        "type": "I",
+        "notes_id": "notes_9"
+      },
+      {
+        "id": "impianto_luci",
+        "title": "Impianto luci",
+        "type": "I",
+        "notes_id": "notes_6"
+      },
+      {
+        "id": "interruttori_di_sicurezza",
+        "title": "Interruttori di sicurezza",
+        "type": "I",
+        "notes_id": ""
+      },
+      {
+        "id": "liquido_freni",
+        "title": "Liquido freni",
+        "type": "I",
+        "notes_id": ""
+      },
+      {
+        "id": "olio_motore",
+        "title": "Olio motore",
+        "type": "R",
+        "notes_id": "notes_9"
+      },
+      {
+        "id": "pressione_e_usura_pneumatici",
+        "title": "Pressione e usura pneumatici",
+        "type": "I",
+        "notes_id": "notes_15"
+      },
+      {
+        "id": "regolazione_gioco_frizione",
+        "title": "Regolazione gioco frizione",
+        "type": "A",
+        "notes_id": ""
+      },
+      {
+        "id": "serraggio_bulloneria",
+        "title": "Serraggio bulloneria",
+        "type": "I",
+        "notes_id": ""
+      },
+      {
+        "id": "tamponi_smorzatori_del_coperchio_testa",
+        "title": "Tamponi smorzatori del coperchio testa",
+        "type": "I",
+        "notes_id": ""
+      },
+      {
+        "id": "tappo_drenaggio_cassa_filtro",
+        "title": "Tappo drenaggio cassa filtro",
+        "type": "C",
+        "notes_id": ""
+      }
+    ]
+  },
+  {
+    "id": "10000",
+    "title": "10000",
+    "operations": [
+      {
+        "id": "anello_o_ring_coperchio_filtro_olio",
+        "title": "Anello O-Ring coperchio filtro olio",
+        "type": "R",
+        "notes_id": ""
+      },
+      {
+        "id": "anello_o_ring_tappo_carico_olio_motore",
+        "title": "Anello O-Ring tappo carico olio motore",
+        "type": "I",
+        "notes_id": ""
+      },
+      {
+        "id": "candela",
+        "title": "Candela",
+        "type": "R",
+        "notes_id": ""
+      },
+      {
+        "id": "cassa_filtro",
+        "title": "Cassa filtro",
+        "type": "C",
+        "notes_id": "notes_17"
+      },
+      {
+        "id": "cuscinetti_di_sterzo_e_gioco_sterzo",
+        "title": "Cuscinetti di sterzo e gioco sterzo",
+        "type": "I",
+        "notes_id": ""
+      },
+      {
+        "id": "cuscinetti_ruote___ruote",
+        "title": "Cuscinetti ruote - Ruote",
+        "type": "I",
+        "notes_id": ""
+      },
+      {
+        "id": "diagnosi_con_strumento",
+        "title": "Diagnosi con strumento",
+        "type": "I",
+        "notes_id": ""
+      },
+      {
+        "id": "dischi_freni_usura_pastiglie",
+        "title": "Dischi freni-Usura pastiglie",
+        "type": "I",
+        "notes_id": "notes_6"
+      },
+      {
+        "id": "filtro_aria",
+        "title": "Filtro aria",
+        "type": "R",
+        "notes_id": ""
+      },
+      {
+        "id": "filtro_olio_motore",
+        "title": "Filtro olio motore",
+        "type": "R",
+        "notes_id": ""
+      },
+      {
+        "id": "funzionamento_generale_del_veicolo",
+        "title": "Funzionamento generale del veicolo",
+        "type": "I",
+        "notes_id": ""
+      },
+      {
+        "id": "gioco_valvole",
+        "title": "Gioco valvole",
+        "type": "A",
+        "notes_id": ""
+      },
+      {
+        "id": "guarnizione_coperchio_testa",
+        "title": "Guarnizione coperchio testa",
+        "type": "I",
+        "notes_id": ""
+      },
+      {
+        "id": "guarnizione_in_alluminio_tappo_scarico_olio_motore",
+        "title": "Guarnizione in alluminio tappo scarico olio motore",
+        "type": "R",
+        "notes_id": "notes_9"
+      },
+      {
+        "id": "guarnizione_vite_fissaggio_filtro_olio_motore",
+        "title": "Guarnizione vite fissaggio filtro olio motore",
+        "type": "R",
+        "notes_id": ""
+      },
+      {
+        "id": "impianti_frenanti",
+        "title": "Impianti frenanti",
+        "type": "I",
+        "notes_id": "notes_9"
+      },
+      {
+        "id": "impianto_luci",
+        "title": "Impianto luci",
+        "type": "I",
+        "notes_id": "notes_6"
+      },
+      {
+        "id": "interruttori_di_sicurezza",
+        "title": "Interruttori di sicurezza",
+        "type": "I",
+        "notes_id": ""
+      },
+      {
+        "id": "liquido_freni",
+        "title": "Liquido freni",
+        "type": "I",
+        "notes_id": ""
+      },
+      {
+        "id": "olio_motore",
+        "title": "Olio motore",
+        "type": "R",
+        "notes_id": "notes_9"
+      },
+      {
+        "id": "orientamento_luci",
+        "title": "Orientamento luci",
+        "type": "I",
+        "notes_id": ""
+      },
+      {
+        "id": "paraoli_forcella",
+        "title": "Paraoli forcella",
+        "type": "I",
+        "notes_id": ""
+      },
+      {
+        "id": "pressione_e_usura_pneumatici",
+        "title": "Pressione e usura pneumatici",
+        "type": "I",
+        "notes_id": "notes_15"
+      },
+      {
+        "id": "regolazione_gioco_frizione",
+        "title": "Regolazione gioco frizione",
+        "type": "A",
+        "notes_id": ""
+      },
+      {
+        "id": "serraggio_bulloneria",
+        "title": "Serraggio bulloneria",
+        "type": "I",
+        "notes_id": ""
+      },
+      {
+        "id": "tamponi_smorzatori_del_coperchio_testa",
+        "title": "Tamponi smorzatori del coperchio testa",
+        "type": "I",
+        "notes_id": ""
+      },
+      {
+        "id": "tappo_drenaggio_cassa_filtro",
+        "title": "Tappo drenaggio cassa filtro",
+        "type": "C",
+        "notes_id": ""
+      },
+      {
+        "id": "tubazioni_freni",
+        "title": "Tubazioni freni",
+        "type": "I",
+        "notes_id": ""
+      },
+      {
+        "id": "tubi_carburante",
+        "title": "Tubi carburante",
+        "type": "I",
+        "notes_id": "notes_16"
+      }
+    ]
+  },
+  {
+    "id": "20000",
+    "title": "20000",
+    "operations": [
+      {
+        "id": "anello_o_ring_coperchio_filtro_olio",
+        "title": "Anello O-Ring coperchio filtro olio",
+        "type": "R",
+        "notes_id": ""
+      },
+      {
+        "id": "anello_o_ring_tappo_carico_olio_motore",
+        "title": "Anello O-Ring tappo carico olio motore",
+        "type": "I",
+        "notes_id": ""
+      },
+      {
+        "id": "candela",
+        "title": "Candela",
+        "type": "R",
+        "notes_id": ""
+      },
+      {
+        "id": "cassa_filtro",
+        "title": "Cassa filtro",
+        "type": "C",
+        "notes_id": "notes_17"
+      },
+      {
+        "id": "cuscinetti_di_sterzo_e_gioco_sterzo",
+        "title": "Cuscinetti di sterzo e gioco sterzo",
+        "type": "I",
+        "notes_id": ""
+      },
+      {
+        "id": "cuscinetti_ruote___ruote",
+        "title": "Cuscinetti ruote - Ruote",
+        "type": "I",
+        "notes_id": ""
+      },
+      {
+        "id": "diagnosi_con_strumento",
+        "title": "Diagnosi con strumento",
+        "type": "I",
+        "notes_id": ""
+      },
+      {
+        "id": "dischi_freni_usura_pastiglie",
+        "title": "Dischi freni-Usura pastiglie",
+        "type": "I",
+        "notes_id": "notes_6"
+      },
+      {
+        "id": "filtro_aria",
+        "title": "Filtro aria",
+        "type": "R",
+        "notes_id": ""
+      },
+      {
+        "id": "filtro_olio_motore",
+        "title": "Filtro olio motore",
+        "type": "R",
+        "notes_id": ""
+      },
+      {
+        "id": "funzionamento_generale_del_veicolo",
+        "title": "Funzionamento generale del veicolo",
+        "type": "I",
+        "notes_id": ""
+      },
+      {
+        "id": "gioco_valvole",
+        "title": "Gioco valvole",
+        "type": "A",
+        "notes_id": ""
+      },
+      {
+        "id": "guarnizione_coperchio_testa",
+        "title": "Guarnizione coperchio testa",
+        "type": "I",
+        "notes_id": ""
+      },
+      {
+        "id": "guarnizione_in_alluminio_tappo_scarico_olio_motore",
+        "title": "Guarnizione in alluminio tappo scarico olio motore",
+        "type": "R",
+        "notes_id": "notes_9"
+      },
+      {
+        "id": "guarnizione_vite_fissaggio_filtro_olio_motore",
+        "title": "Guarnizione vite fissaggio filtro olio motore",
+        "type": "R",
+        "notes_id": ""
+      },
+      {
+        "id": "impianti_frenanti",
+        "title": "Impianti frenanti",
+        "type": "I",
+        "notes_id": "notes_9"
+      },
+      {
+        "id": "impianto_luci",
+        "title": "Impianto luci",
+        "type": "I",
+        "notes_id": "notes_6"
+      },
+      {
+        "id": "interruttori_di_sicurezza",
+        "title": "Interruttori di sicurezza",
+        "type": "I",
+        "notes_id": ""
+      },
+      {
+        "id": "liquido_freni",
+        "title": "Liquido freni",
+        "type": "I",
+        "notes_id": ""
+      },
+      {
+        "id": "olio_motore",
+        "title": "Olio motore",
+        "type": "R",
+        "notes_id": "notes_9"
+      },
+      {
+        "id": "orientamento_luci",
+        "title": "Orientamento luci",
+        "type": "I",
+        "notes_id": ""
+      },
+      {
+        "id": "paraoli_forcella",
+        "title": "Paraoli forcella",
+        "type": "I",
+        "notes_id": ""
+      },
+      {
+        "id": "pressione_e_usura_pneumatici",
+        "title": "Pressione e usura pneumatici",
+        "type": "I",
+        "notes_id": "notes_15"
+      },
+      {
+        "id": "regolazione_gioco_frizione",
+        "title": "Regolazione gioco frizione",
+        "type": "A",
+        "notes_id": ""
+      },
+      {
+        "id": "serraggio_bulloneria",
+        "title": "Serraggio bulloneria",
+        "type": "I",
+        "notes_id": ""
+      },
+      {
+        "id": "assetto_motociclo",
+        "title": "Assetto motociclo",
+        "type": "I",
+        "notes_id": ""
+      },
+      {
+        "id": "tamponi_smorzatori_del_coperchio_testa",
+        "title": "Tamponi smorzatori del coperchio testa",
+        "type": "I",
+        "notes_id": ""
+      },
+      {
+        "id": "tappo_drenaggio_cassa_filtro",
+        "title": "Tappo drenaggio cassa filtro",
+        "type": "C",
+        "notes_id": ""
+      },
+      {
+        "id": "tubazioni_freni",
+        "title": "Tubazioni freni",
+        "type": "I",
+        "notes_id": ""
+      },
+      {
+        "id": "tubi_carburante",
+        "title": "Tubi carburante",
+        "type": "I",
+        "notes_id": "notes_16"
+      }
+    ]
+  },
+  {
+    "id": "30000",
+    "title": "30000",
+    "operations": [
+      {
+        "id": "anello_o_ring_coperchio_filtro_olio",
+        "title": "Anello O-Ring coperchio filtro olio",
+        "type": "R",
+        "notes_id": ""
+      },
+      {
+        "id": "anello_o_ring_tappo_carico_olio_cambio",
+        "title": "Anello O-Ring tappo carico olio cambio",
+        "type": "I",
+        "notes_id": ""
+      },
+      {
+        "id": "anello_o_ring_tappo_carico_olio_motore",
+        "title": "Anello O-Ring tappo carico olio motore",
+        "type": "I",
+        "notes_id": ""
+      },
+      {
+        "id": "candela",
+        "title": "Candela",
+        "type": "R",
+        "notes_id": ""
+      },
+      {
+        "id": "cassa_filtro",
+        "title": "Cassa filtro",
+        "type": "C",
+        "notes_id": "notes_17"
+      },
+      {
+        "id": "cuscinetti_di_sterzo_e_gioco_sterzo",
+        "title": "Cuscinetti di sterzo e gioco sterzo",
+        "type": "I",
+        "notes_id": ""
+      },
+      {
+        "id": "cuscinetti_ruote___ruote",
+        "title": "Cuscinetti ruote - Ruote",
+        "type": "I",
+        "notes_id": ""
+      },
+      {
+        "id": "diagnosi_con_strumento",
+        "title": "Diagnosi con strumento",
+        "type": "I",
+        "notes_id": ""
+      },
+      {
+        "id": "dischi_freni_usura_pastiglie",
+        "title": "Dischi freni-Usura pastiglie",
+        "type": "I",
+        "notes_id": "notes_6"
+      },
+      {
+        "id": "filtro_aria",
+        "title": "Filtro aria",
+        "type": "R",
+        "notes_id": ""
+      },
+      {
+        "id": "filtro_olio_motore",
+        "title": "Filtro olio motore",
+        "type": "R",
+        "notes_id": ""
+      },
+      {
+        "id": "funzionamento_generale_del_veicolo",
+        "title": "Funzionamento generale del veicolo",
+        "type": "I",
+        "notes_id": ""
+      },
+      {
+        "id": "gioco_valvole",
+        "title": "Gioco valvole",
+        "type": "A",
+        "notes_id": ""
+      },
+      {
+        "id": "guarnizione_coperchio_testa",
+        "title": "Guarnizione coperchio testa",
+        "type": "I",
+        "notes_id": ""
+      },
+      {
+        "id": "guarnizione_in_alluminio_tappo_scarico_olio_cambio",
+        "title": "Guarnizione in alluminio tappo scarico olio cambio",
+        "type": "R",
+        "notes_id": "notes_10"
+      },
+      {
+        "id": "guarnizione_in_alluminio_tappo_scarico_olio_motore",
+        "title": "Guarnizione in alluminio tappo scarico olio motore",
+        "type": "R",
+        "notes_id": "notes_9"
+      },
+      {
+        "id": "guarnizione_tappo_scarico_olio_trasmissione",
+        "title": "Guarnizione tappo scarico olio trasmissione",
+        "type": "R",
+        "notes_id": ""
+      },
+      {
+        "id": "guarnizione_vite_fissaggio_filtro_olio_motore",
+        "title": "Guarnizione vite fissaggio filtro olio motore",
+        "type": "R",
+        "notes_id": ""
+      },
+      {
+        "id": "impianti_frenanti",
+        "title": "Impianti frenanti",
+        "type": "I",
+        "notes_id": "notes_9"
+      },
+      {
+        "id": "impianto_luci",
+        "title": "Impianto luci",
+        "type": "I",
+        "notes_id": "notes_6"
+      },
+      {
+        "id": "interruttori_di_sicurezza",
+        "title": "Interruttori di sicurezza",
+        "type": "I",
+        "notes_id": ""
+      },
+      {
+        "id": "liquido_freni",
+        "title": "Liquido freni",
+        "type": "I",
+        "notes_id": ""
+      },
+      {
+        "id": "olio_cambio",
+        "title": "Olio cambio",
+        "type": "R",
+        "notes_id": ""
+      },
+      {
+        "id": "olio_motore",
+        "title": "Olio motore",
+        "type": "R",
+        "notes_id": "notes_9"
+      },
+      {
+        "id": "olio_trasmissione_finale",
+        "title": "Olio trasmissione finale",
+        "type": "R",
+        "notes_id": ""
+      },
+      {
+        "id": "orientamento_luci",
+        "title": "Orientamento luci",
+        "type": "I",
+        "notes_id": ""
+      },
+      {
+        "id": "paraoli_forcella",
+        "title": "Paraoli forcella",
+        "type": "I",
+        "notes_id": ""
+      },
+      {
+        "id": "pressione_e_usura_pneumatici",
+        "title": "Pressione e usura pneumatici",
+        "type": "I",
+        "notes_id": "notes_15"
+      },
+      {
+        "id": "regolazione_gioco_frizione",
+        "title": "Regolazione gioco frizione",
+        "type": "A",
+        "notes_id": ""
+      },
+      {
+        "id": "rondella_tappo_di_carico_olio_trasmissione",
+        "title": "Rondella tappo di carico olio trasmissione",
+        "type": "R",
+        "notes_id": ""
+      },
+      {
+        "id": "serraggio_bulloneria",
+        "title": "Serraggio bulloneria",
+        "type": "I",
+        "notes_id": ""
+      },
+      {
+        "id": "tamponi_smorzatori_del_coperchio_testa",
+        "title": "Tamponi smorzatori del coperchio testa",
+        "type": "I",
+        "notes_id": ""
+      },
+      {
+        "id": "tappo_drenaggio_cassa_filtro",
+        "title": "Tappo drenaggio cassa filtro",
+        "type": "C",
+        "notes_id": ""
+      },
+      {
+        "id": "tubazioni_freni",
+        "title": "Tubazioni freni",
+        "type": "I",
+        "notes_id": ""
+      },
+      {
+        "id": "tubi_carburante",
+        "title": "Tubi carburante",
+        "type": "I",
+        "notes_id": "notes_16"
+      }
+    ]
+  },
+  {
+    "id": "40000",
+    "title": "40000",
+    "operations": [
+      {
+        "id": "anello_o_ring_coperchio_filtro_olio",
+        "title": "Anello O-Ring coperchio filtro olio",
+        "type": "R",
+        "notes_id": ""
+      },
+      {
+        "id": "anello_o_ring_tappo_carico_olio_motore",
+        "title": "Anello O-Ring tappo carico olio motore",
+        "type": "I",
+        "notes_id": ""
+      },
+      {
+        "id": "candela",
+        "title": "Candela",
+        "type": "R",
+        "notes_id": ""
+      },
+      {
+        "id": "cassa_filtro",
+        "title": "Cassa filtro",
+        "type": "C",
+        "notes_id": "notes_17"
+      },
+      {
+        "id": "cuscinetti_di_sterzo_e_gioco_sterzo",
+        "title": "Cuscinetti di sterzo e gioco sterzo",
+        "type": "I",
+        "notes_id": ""
+      },
+      {
+        "id": "cuscinetti_ruote___ruote",
+        "title": "Cuscinetti ruote - Ruote",
+        "type": "I",
+        "notes_id": ""
+      },
+      {
+        "id": "diagnosi_con_strumento",
+        "title": "Diagnosi con strumento",
+        "type": "I",
+        "notes_id": ""
+      },
+      {
+        "id": "dischi_freni_usura_pastiglie",
+        "title": "Dischi freni-Usura pastiglie",
+        "type": "I",
+        "notes_id": "notes_6"
+      },
+      {
+        "id": "filtro_aria",
+        "title": "Filtro aria",
+        "type": "R",
+        "notes_id": ""
+      },
+      {
+        "id": "filtro_olio_motore",
+        "title": "Filtro olio motore",
+        "type": "R",
+        "notes_id": ""
+      },
+      {
+        "id": "funzionamento_generale_del_veicolo",
+        "title": "Funzionamento generale del veicolo",
+        "type": "I",
+        "notes_id": ""
+      },
+      {
+        "id": "gioco_valvole",
+        "title": "Gioco valvole",
+        "type": "A",
+        "notes_id": ""
+      },
+      {
+        "id": "guarnizione_coperchio_testa",
+        "title": "Guarnizione coperchio testa",
+        "type": "I",
+        "notes_id": ""
+      },
+      {
+        "id": "guarnizione_in_alluminio_tappo_scarico_olio_motore",
+        "title": "Guarnizione in alluminio tappo scarico olio motore",
+        "type": "R",
+        "notes_id": "notes_9"
+      },
+      {
+        "id": "guarnizione_vite_fissaggio_filtro_olio_motore",
+        "title": "Guarnizione vite fissaggio filtro olio motore",
+        "type": "R",
+        "notes_id": ""
+      },
+      {
+        "id": "impianti_frenanti",
+        "title": "Impianti frenanti",
+        "type": "I",
+        "notes_id": "notes_9"
+      },
+      {
+        "id": "impianto_luci",
+        "title": "Impianto luci",
+        "type": "I",
+        "notes_id": "notes_6"
+      },
+      {
+        "id": "interruttori_di_sicurezza",
+        "title": "Interruttori di sicurezza",
+        "type": "I",
+        "notes_id": ""
+      },
+      {
+        "id": "liquido_freni",
+        "title": "Liquido freni",
+        "type": "I",
+        "notes_id": ""
+      },
+      {
+        "id": "olio_forcella",
+        "title": "Olio forcella",
+        "type": "R",
+        "notes_id": "notes_10"
+      },
+      {
+        "id": "olio_motore",
+        "title": "Olio motore",
+        "type": "R",
+        "notes_id": "notes_9"
+      },
+      {
+        "id": "orientamento_luci",
+        "title": "Orientamento luci",
+        "type": "I",
+        "notes_id": ""
+      },
+      {
+        "id": "pressione_e_usura_pneumatici",
+        "title": "Pressione e usura pneumatici",
+        "type": "I",
+        "notes_id": "notes_15"
+      },
+      {
+        "id": "regolazione_gioco_frizione",
+        "title": "Regolazione gioco frizione",
+        "type": "A",
+        "notes_id": ""
+      },
+      {
+        "id": "serraggio_bulloneria",
+        "title": "Serraggio bulloneria",
+        "type": "I",
+        "notes_id": ""
+      },
+      {
+        "id": "assetto_motociclo",
+        "title": "Assetto motociclo",
+        "type": "I",
+        "notes_id": ""
+      },
+      {
+        "id": "tamponi_smorzatori_del_coperchio_testa",
+        "title": "Tamponi smorzatori del coperchio testa",
+        "type": "I",
+        "notes_id": ""
+      },
+      {
+        "id": "tappo_drenaggio_cassa_filtro",
+        "title": "Tappo drenaggio cassa filtro",
+        "type": "C",
+        "notes_id": ""
+      },
+      {
+        "id": "tubazioni_freni",
+        "title": "Tubazioni freni",
+        "type": "I",
+        "notes_id": ""
+      },
+      {
+        "id": "tubi_carburante",
+        "title": "Tubi carburante",
+        "type": "I",
+        "notes_id": "notes_16"
+      }
+    ]
+  },
+  {
+    "id": "50000",
+    "title": "50000",
+    "operations": [
+      {
+        "id": "anello_o_ring_coperchio_filtro_olio",
+        "title": "Anello O-Ring coperchio filtro olio",
+        "type": "R",
+        "notes_id": ""
+      },
+      {
+        "id": "anello_o_ring_tappo_carico_olio_motore",
+        "title": "Anello O-Ring tappo carico olio motore",
+        "type": "I",
+        "notes_id": ""
+      },
+      {
+        "id": "candela",
+        "title": "Candela",
+        "type": "R",
+        "notes_id": ""
+      },
+      {
+        "id": "cassa_filtro",
+        "title": "Cassa filtro",
+        "type": "C",
+        "notes_id": "notes_17"
+      },
+      {
+        "id": "cuscinetti_di_sterzo_e_gioco_sterzo",
+        "title": "Cuscinetti di sterzo e gioco sterzo",
+        "type": "I",
+        "notes_id": ""
+      },
+      {
+        "id": "cuscinetti_ruote___ruote",
+        "title": "Cuscinetti ruote - Ruote",
+        "type": "I",
+        "notes_id": ""
+      },
+      {
+        "id": "diagnosi_con_strumento",
+        "title": "Diagnosi con strumento",
+        "type": "I",
+        "notes_id": ""
+      },
+      {
+        "id": "dischi_freni_usura_pastiglie",
+        "title": "Dischi freni-Usura pastiglie",
+        "type": "I",
+        "notes_id": "notes_6"
+      },
+      {
+        "id": "filtro_aria",
+        "title": "Filtro aria",
+        "type": "R",
+        "notes_id": ""
+      },
+      {
+        "id": "filtro_olio_motore",
+        "title": "Filtro olio motore",
+        "type": "R",
+        "notes_id": ""
+      },
+      {
+        "id": "funzionamento_generale_del_veicolo",
+        "title": "Funzionamento generale del veicolo",
+        "type": "I",
+        "notes_id": ""
+      },
+      {
+        "id": "gioco_valvole",
+        "title": "Gioco valvole",
+        "type": "A",
+        "notes_id": ""
+      },
+      {
+        "id": "guarnizione_coperchio_testa",
+        "title": "Guarnizione coperchio testa",
+        "type": "I",
+        "notes_id": ""
+      },
+      {
+        "id": "guarnizione_in_alluminio_tappo_scarico_olio_motore",
+        "title": "Guarnizione in alluminio tappo scarico olio motore",
+        "type": "R",
+        "notes_id": "notes_9"
+      },
+      {
+        "id": "guarnizione_vite_fissaggio_filtro_olio_motore",
+        "title": "Guarnizione vite fissaggio filtro olio motore",
+        "type": "R",
+        "notes_id": ""
+      },
+      {
+        "id": "impianti_frenanti",
+        "title": "Impianti frenanti",
+        "type": "I",
+        "notes_id": "notes_9"
+      },
+      {
+        "id": "impianto_luci",
+        "title": "Impianto luci",
+        "type": "I",
+        "notes_id": "notes_6"
+      },
+      {
+        "id": "interruttori_di_sicurezza",
+        "title": "Interruttori di sicurezza",
+        "type": "I",
+        "notes_id": ""
+      },
+      {
+        "id": "liquido_freni",
+        "title": "Liquido freni",
+        "type": "I",
+        "notes_id": ""
+      },
+      {
+        "id": "olio_motore",
+        "title": "Olio motore",
+        "type": "R",
+        "notes_id": "notes_9"
+      },
+      {
+        "id": "orientamento_luci",
+        "title": "Orientamento luci",
+        "type": "I",
+        "notes_id": ""
+      },
+      {
+        "id": "paraoli_forcella",
+        "title": "Paraoli forcella",
+        "type": "I",
+        "notes_id": ""
+      },
+      {
+        "id": "pressione_e_usura_pneumatici",
+        "title": "Pressione e usura pneumatici",
+        "type": "I",
+        "notes_id": "notes_15"
+      },
+      {
+        "id": "regolazione_gioco_frizione",
+        "title": "Regolazione gioco frizione",
+        "type": "A",
+        "notes_id": ""
+      },
+      {
+        "id": "serraggio_bulloneria",
+        "title": "Serraggio bulloneria",
+        "type": "I",
+        "notes_id": ""
+      },
+      {
+        "id": "tamponi_smorzatori_del_coperchio_testa",
+        "title": "Tamponi smorzatori del coperchio testa",
+        "type": "I",
+        "notes_id": ""
+      },
+      {
+        "id": "tappo_drenaggio_cassa_filtro",
+        "title": "Tappo drenaggio cassa filtro",
+        "type": "C",
+        "notes_id": ""
+      },
+      {
+        "id": "tubazioni_freni",
+        "title": "Tubazioni freni",
+        "type": "I",
+        "notes_id": ""
+      },
+      {
+        "id": "tubi_carburante",
+        "title": "Tubi carburante",
+        "type": "I",
+        "notes_id": "notes_16"
+      }
+    ]
+  },
+  {
+    "id": "60000",
+    "title": "60000",
+    "operations": [
+      {
+        "id": "anello_o_ring_coperchio_filtro_olio",
+        "title": "Anello O-Ring coperchio filtro olio",
+        "type": "R",
+        "notes_id": ""
+      },
+      {
+        "id": "anello_o_ring_tappo_carico_olio_cambio",
+        "title": "Anello O-Ring tappo carico olio cambio",
+        "type": "I",
+        "notes_id": ""
+      },
+      {
+        "id": "anello_o_ring_tappo_carico_olio_motore",
+        "title": "Anello O-Ring tappo carico olio motore",
+        "type": "I",
+        "notes_id": ""
+      },
+      {
+        "id": "candela",
+        "title": "Candela",
+        "type": "R",
+        "notes_id": ""
+      },
+      {
+        "id": "cassa_filtro",
+        "title": "Cassa filtro",
+        "type": "C",
+        "notes_id": "notes_17"
+      },
+      {
+        "id": "cuscinetti_di_sterzo_e_gioco_sterzo",
+        "title": "Cuscinetti di sterzo e gioco sterzo",
+        "type": "I",
+        "notes_id": ""
+      },
+      {
+        "id": "cuscinetti_ruote___ruote",
+        "title": "Cuscinetti ruote - Ruote",
+        "type": "I",
+        "notes_id": ""
+      },
+      {
+        "id": "diagnosi_con_strumento",
+        "title": "Diagnosi con strumento",
+        "type": "I",
+        "notes_id": ""
+      },
+      {
+        "id": "dischi_freni_usura_pastiglie",
+        "title": "Dischi freni-Usura pastiglie",
+        "type": "I",
+        "notes_id": "notes_6"
+      },
+      {
+        "id": "filtro_aria",
+        "title": "Filtro aria",
+        "type": "R",
+        "notes_id": ""
+      },
+      {
+        "id": "filtro_olio_motore",
+        "title": "Filtro olio motore",
+        "type": "R",
+        "notes_id": ""
+      },
+      {
+        "id": "funzionamento_generale_del_veicolo",
+        "title": "Funzionamento generale del veicolo",
+        "type": "I",
+        "notes_id": ""
+      },
+      {
+        "id": "gioco_valvole",
+        "title": "Gioco valvole",
+        "type": "A",
+        "notes_id": ""
+      },
+      {
+        "id": "guarnizione_coperchio_testa",
+        "title": "Guarnizione coperchio testa",
+        "type": "I",
+        "notes_id": ""
+      },
+      {
+        "id": "guarnizione_in_alluminio_tappo_scarico_olio_cambio",
+        "title": "Guarnizione in alluminio tappo scarico olio cambio",
+        "type": "R",
+        "notes_id": "notes_10"
+      },
+      {
+        "id": "guarnizione_in_alluminio_tappo_scarico_olio_motore",
+        "title": "Guarnizione in alluminio tappo scarico olio motore",
+        "type": "R",
+        "notes_id": "notes_9"
+      },
+      {
+        "id": "guarnizione_tappo_scarico_olio_trasmissione",
+        "title": "Guarnizione tappo scarico olio trasmissione",
+        "type": "R",
+        "notes_id": ""
+      },
+      {
+        "id": "guarnizione_vite_fissaggio_filtro_olio_motore",
+        "title": "Guarnizione vite fissaggio filtro olio motore",
+        "type": "R",
+        "notes_id": ""
+      },
+      {
+        "id": "impianti_frenanti",
+        "title": "Impianti frenanti",
+        "type": "I",
+        "notes_id": "notes_9"
+      },
+      {
+        "id": "impianto_luci",
+        "title": "Impianto luci",
+        "type": "I",
+        "notes_id": "notes_6"
+      },
+      {
+        "id": "interruttori_di_sicurezza",
+        "title": "Interruttori di sicurezza",
+        "type": "I",
+        "notes_id": ""
+      },
+      {
+        "id": "liquido_freni",
+        "title": "Liquido freni",
+        "type": "I",
+        "notes_id": ""
+      },
+      {
+        "id": "olio_cambio",
+        "title": "Olio cambio",
+        "type": "R",
+        "notes_id": ""
+      },
+      {
+        "id": "olio_motore",
+        "title": "Olio motore",
+        "type": "R",
+        "notes_id": "notes_9"
+      },
+      {
+        "id": "olio_trasmissione_finale",
+        "title": "Olio trasmissione finale",
+        "type": "R",
+        "notes_id": ""
+      },
+      {
+        "id": "orientamento_luci",
+        "title": "Orientamento luci",
+        "type": "I",
+        "notes_id": ""
+      },
+      {
+        "id": "paraoli_forcella",
+        "title": "Paraoli forcella",
+        "type": "I",
+        "notes_id": ""
+      },
+      {
+        "id": "pressione_e_usura_pneumatici",
+        "title": "Pressione e usura pneumatici",
+        "type": "I",
+        "notes_id": "notes_15"
+      },
+      {
+        "id": "regolazione_gioco_frizione",
+        "title": "Regolazione gioco frizione",
+        "type": "A",
+        "notes_id": ""
+      },
+      {
+        "id": "rondella_tappo_di_carico_olio_trasmissione",
+        "title": "Rondella tappo di carico olio trasmissione",
+        "type": "R",
+        "notes_id": ""
+      },
+      {
+        "id": "serraggio_bulloneria",
+        "title": "Serraggio bulloneria",
+        "type": "I",
+        "notes_id": ""
+      },
+      {
+        "id": "assetto_motociclo",
+        "title": "Assetto motociclo",
+        "type": "I",
+        "notes_id": ""
+      },
+      {
+        "id": "tamponi_smorzatori_del_coperchio_testa",
+        "title": "Tamponi smorzatori del coperchio testa",
+        "type": "I",
+        "notes_id": ""
+      },
+      {
+        "id": "tappo_drenaggio_cassa_filtro",
+        "title": "Tappo drenaggio cassa filtro",
+        "type": "C",
+        "notes_id": ""
+      },
+      {
+        "id": "tubazioni_freni",
+        "title": "Tubazioni freni",
+        "type": "I",
+        "notes_id": ""
+      },
+      {
+        "id": "tubi_carburante",
+        "title": "Tubi carburante",
+        "type": "I",
+        "notes_id": "notes_16"
+      }
+    ]
+  },
+  {
+    "id": "ogni_12_mesi",
+    "title": "OGNI 12 MESI",
+    "operations": [
+      {
+        "id": "anello_o_ring_coperchio_filtro_olio",
+        "title": "Anello O-Ring coperchio filtro olio",
+        "type": "R",
+        "notes_id": ""
+      },
+      {
+        "id": "anello_o_ring_tappo_carico_olio_motore",
+        "title": "Anello O-Ring tappo carico olio motore",
+        "type": "I",
+        "notes_id": ""
+      },
+      {
+        "id": "cuscinetti_di_sterzo_e_gioco_sterzo",
+        "title": "Cuscinetti di sterzo e gioco sterzo",
+        "type": "I",
+        "notes_id": ""
+      },
+      {
+        "id": "cuscinetti_ruote___ruote",
+        "title": "Cuscinetti ruote - Ruote",
+        "type": "I",
+        "notes_id": ""
+      },
+      {
+        "id": "diagnosi_con_strumento",
+        "title": "Diagnosi con strumento",
+        "type": "I",
+        "notes_id": ""
+      },
+      {
+        "id": "dischi_freni_usura_pastiglie",
+        "title": "Dischi freni-Usura pastiglie",
+        "type": "I",
+        "notes_id": "notes_6"
+      },
+      {
+        "id": "filtro_olio_motore",
+        "title": "Filtro olio motore",
+        "type": "R",
+        "notes_id": ""
+      },
+      {
+        "id": "funzionamento_generale_del_veicolo",
+        "title": "Funzionamento generale del veicolo",
+        "type": "I",
+        "notes_id": ""
+      },
+      {
+        "id": "guarnizione_in_alluminio_tappo_scarico_olio_motore",
+        "title": "Guarnizione in alluminio tappo scarico olio motore",
+        "type": "R",
+        "notes_id": "notes_9"
+      },
+      {
+        "id": "guarnizione_vite_fissaggio_filtro_olio_motore",
+        "title": "Guarnizione vite fissaggio filtro olio motore",
+        "type": "R",
+        "notes_id": ""
+      },
+      {
+        "id": "impianti_frenanti",
+        "title": "Impianti frenanti",
+        "type": "I",
+        "notes_id": "notes_9"
+      },
+      {
+        "id": "impianto_luci",
+        "title": "Impianto luci",
+        "type": "I",
+        "notes_id": "notes_6"
+      },
+      {
+        "id": "interruttori_di_sicurezza",
+        "title": "Interruttori di sicurezza",
+        "type": "I",
+        "notes_id": ""
+      },
+      {
+        "id": "liquido_freni",
+        "title": "Liquido freni",
+        "type": "I",
+        "notes_id": ""
+      },
+      {
+        "id": "olio_motore",
+        "title": "Olio motore",
+        "type": "R",
+        "notes_id": "notes_9"
+      },
+      {
+        "id": "pressione_e_usura_pneumatici",
+        "title": "Pressione e usura pneumatici",
+        "type": "I",
+        "notes_id": "notes_15"
+      },
+      {
+        "id": "regolazione_gioco_frizione",
+        "title": "Regolazione gioco frizione",
+        "type": "A",
+        "notes_id": ""
+      },
+      {
+        "id": "assetto_motociclo",
+        "title": "Assetto motociclo",
+        "type": "I",
+        "notes_id": ""
+      },
+      {
+        "id": "tappo_drenaggio_cassa_filtro",
+        "title": "Tappo drenaggio cassa filtro",
+        "type": "C",
+        "notes_id": ""
+      },
+      {
+        "id": "tubi_carburante",
+        "title": "Tubi carburante",
+        "type": "I",
+        "notes_id": "notes_16"
+      }
+    ]
+  },
+  {
+    "id": "ogni_24_mesi",
+    "title": "OGNI 24 MESI",
+    "operations": [
+      {
+        "id": "anello_o_ring_coperchio_filtro_olio",
+        "title": "Anello O-Ring coperchio filtro olio",
+        "type": "R",
+        "notes_id": ""
+      },
+      {
+        "id": "anello_o_ring_tappo_carico_olio_motore",
+        "title": "Anello O-Ring tappo carico olio motore",
+        "type": "I",
+        "notes_id": ""
+      },
+      {
+        "id": "cuscinetti_di_sterzo_e_gioco_sterzo",
+        "title": "Cuscinetti di sterzo e gioco sterzo",
+        "type": "I",
+        "notes_id": ""
+      },
+      {
+        "id": "cuscinetti_ruote___ruote",
+        "title": "Cuscinetti ruote - Ruote",
+        "type": "I",
+        "notes_id": ""
+      },
+      {
+        "id": "diagnosi_con_strumento",
+        "title": "Diagnosi con strumento",
+        "type": "I",
+        "notes_id": ""
+      },
+      {
+        "id": "dischi_freni_usura_pastiglie",
+        "title": "Dischi freni-Usura pastiglie",
+        "type": "I",
+        "notes_id": "notes_6"
+      },
+      {
+        "id": "filtro_olio_motore",
+        "title": "Filtro olio motore",
+        "type": "R",
+        "notes_id": ""
+      },
+      {
+        "id": "funzionamento_generale_del_veicolo",
+        "title": "Funzionamento generale del veicolo",
+        "type": "I",
+        "notes_id": ""
+      },
+      {
+        "id": "guarnizione_in_alluminio_tappo_scarico_olio_motore",
+        "title": "Guarnizione in alluminio tappo scarico olio motore",
+        "type": "R",
+        "notes_id": "notes_9"
+      },
+      {
+        "id": "guarnizione_vite_fissaggio_filtro_olio_motore",
+        "title": "Guarnizione vite fissaggio filtro olio motore",
+        "type": "R",
+        "notes_id": ""
+      },
+      {
+        "id": "impianti_frenanti",
+        "title": "Impianti frenanti",
+        "type": "I",
+        "notes_id": "notes_9"
+      },
+      {
+        "id": "impianto_luci",
+        "title": "Impianto luci",
+        "type": "I",
+        "notes_id": "notes_6"
+      },
+      {
+        "id": "interruttori_di_sicurezza",
+        "title": "Interruttori di sicurezza",
+        "type": "I",
+        "notes_id": ""
+      },
+      {
+        "id": "liquido_freni",
+        "title": "Liquido freni",
+        "type": "R",
+        "notes_id": ""
+      },
+      {
+        "id": "olio_motore",
+        "title": "Olio motore",
+        "type": "R",
+        "notes_id": "notes_9"
+      },
+      {
+        "id": "pressione_e_usura_pneumatici",
+        "title": "Pressione e usura pneumatici",
+        "type": "I",
+        "notes_id": "notes_15"
+      },
+      {
+        "id": "regolazione_gioco_frizione",
+        "title": "Regolazione gioco frizione",
+        "type": "A",
+        "notes_id": ""
+      },
+      {
+        "id": "assetto_motociclo",
+        "title": "Assetto motociclo",
+        "type": "I",
+        "notes_id": ""
+      },
+      {
+        "id": "tappo_drenaggio_cassa_filtro",
+        "title": "Tappo drenaggio cassa filtro",
+        "type": "C",
+        "notes_id": ""
+      },
+      {
+        "id": "tubi_carburante",
+        "title": "Tubi carburante",
+        "type": "I",
+        "notes_id": "notes_16"
+      }
+    ]
+  }
+]

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:textSize="@dimen/text_size_14"
+    android:textColor="@color/azure"
+    android:id="@+id/tvName"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingHorizontal="@dimen/margin_s"
+    android:paddingVertical="@dimen/margin_xs"
+    app:layout_constraintTop_toTopOf="parent"
+    style="@style/TextView.Large.Medium"/>

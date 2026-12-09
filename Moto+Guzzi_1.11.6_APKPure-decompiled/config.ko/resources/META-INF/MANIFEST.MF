@@ -1,0 +1,11 @@
+Manifest-Version: 1.0
+
+Name: AndroidManifest.xml
+SHA1-Digest: fB3YvlQThGBmNP6bL3llEhaU7wY=
+
+Name: resources.arsc
+SHA1-Digest: KWxbvW5Iq5nmTGjIzU6Yk8rAjS8=
+
+Name: stamp-cert-sha256
+SHA1-Digest: 5vTkm69vqAbusD/fho7oWwc7j+I=
+

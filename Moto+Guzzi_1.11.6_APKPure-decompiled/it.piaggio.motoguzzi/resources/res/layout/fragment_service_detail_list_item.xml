@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <com.google.android.material.checkbox.MaterialCheckBox
+        android:textSize="@dimen/text_size_sp_l"
+        android:id="@+id/interventionCheckbox"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:button="@null"
+        android:minHeight="46dp"
+        android:drawableEnd="?android:attr/listChoiceIndicatorMultiple"
+        android:paddingStart="@dimen/padding_s"
+        android:paddingEnd="@dimen/padding_xxs"/>
+    <TextView
+        android:textColor="#bbb"
+        android:id="@+id/interventionNotes"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="@dimen/margin_s"
+        android:layout_marginStart="@dimen/margin_s"
+        android:layout_marginEnd="@dimen/margin_s"
+        style="@style/TextAppearance.AppCompat.Caption"/>
+</LinearLayout>

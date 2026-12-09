@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="horizontal"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <TextView
+        android:textStyle="bold"
+        android:textColor="@color/text_interactive_deselected"
+        android:gravity="center_vertical"
+        android:id="@+id/text_field_label"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:lines="1"
+        android:drawablePadding="@dimen/padding_s"
+        android:layout_marginEnd="@dimen/margin_s"
+        style="@style/TextView.Small"/>
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/text_field_value_layout"
+        android:paddingTop="@dimen/padding_xs"
+        android:paddingBottom="@dimen/padding_xs"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:errorEnabled="true">
+        <com.google.android.material.textfield.TextInputEditText
+            android:textStyle="bold"
+            android:id="@+id/text_field_value"
+            android:background="@null"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:lines="1"
+            android:textAlignment="viewEnd"/>
+    </com.google.android.material.textfield.TextInputLayout>
+</LinearLayout>

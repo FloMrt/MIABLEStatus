@@ -1,0 +1,26 @@
+{
+  "type": "ON_PREM",
+  "system": "HMP",
+  "client": "100",
+  "auth": {
+    "scheme": "BASIC",
+    "username": "APIGW",
+    "password": "P1aggi@17"
+  },
+  "urls":
+  {
+    "token":"https://apigateway.piaggio.com:1443/api0040?apikey=NokRNYegfr1ODBOibercVbossW4RhEe8",
+    "contact":"https://apigateway.piaggio.com:1443/api0040?apikey=NokRNYegfr1ODBOibercVbossW4RhEe8&type=Contact",
+    "interaction":"https://apigateway.piaggio.com:1443/api0040?apikey=NokRNYegfr1ODBOibercVbossW4RhEe8&type=Interaction&brand=MOTOGUZZI",
+    "offer":"https://apigateway.piaggio.com:1443/api0040?apikey=NokRNYegfr1ODBOibercVbossW4RhEe8&type=Interaction",
+    "recommendations":"https://apigateway.piaggio.com:1443/api0040?apikey=NokRNYegfr1ODBOibercVbossW4RhEe8&type=Recommendation",
+    "coupon":"",
+    "wallet":""
+  },
+  "tracker":{
+
+    "enabled":true,
+    "scheme":"MIDDLEWARE",
+    "url":"https://hybtrackp.piaggio.com"
+  }
+}

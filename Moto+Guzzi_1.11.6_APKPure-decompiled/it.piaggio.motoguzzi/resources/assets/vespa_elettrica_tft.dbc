@@ -1,0 +1,73 @@
+VERSION ""
+
+
+NS_ :
+    NS_DESC_
+    CM_
+    BA_DEF_
+    BA_
+    VAL_
+    CAT_DEF_
+    CAT_
+    FILTER
+    BA_DEF_DEF_
+    EV_DATA_
+    ENVVAR_DATA_
+    SGTYPE_
+    SGTYPE_VAL_
+    BA_DEF_SGTYPE_
+    BA_SGTYPE_
+    SIG_TYPE_REF_
+    VAL_TABLE_
+    SIG_GROUP_
+    SIG_VALTYPE_
+    SIGTYPE_VALTYPE_
+    BO_TX_BU_
+    BA_DEF_REL_
+    BA_REL_
+    BA_DEF_DEF_REL_
+    BU_SG_REL_
+    BU_EV_REL_
+    BU_BO_REL_
+    SG_MUL_VAL_
+
+BS_:
+
+BU_: ECU HMI PMP3 VMS BMS0
+
+BO_ 768 button: 8 ECU
+ SG_ FIRST : 15|8@0+ (1,0) [0|0] "15" Vector__XXX
+ SG_ SECOND : 39|8@0+ (1,0) [0|0] "16" Vector__XXX
+
+BO_ 544 DSB2: 8 Vector__XXX
+ SG_ units_SELECTION : 15|8@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ ActivePage_DSB : 63|8@0+ (1,0) [0|0] "13" Vector__XXX
+
+BO_ 259 VMS_to_BancoTestUID: 8 VMS
+ SG_ UID_Torque : 7|8@0+ (0.1,10) [-10|20] "Nm" Vector__XXX
+ SG_ UID_KnobPosition : 31|8@0+ (0.5,0) [0|100] "%" Vector__XXX
+
+BO_ 193 BMS_to_VMS_1: 8 Vector__XXX
+ SG_ Battery_current : 23|8@0+ (1,-100) [-100|155] "A"  VMS
+ SG_ Battery_temperature : 31|8@0+ (1,-40) [-40|215] "C"  VMS
+ SG_ Battery_voltage : 15|8@0+ (0.3,0) [0|76.5] "V"  VMS
+
+BO_ 512 VMS_to_DSB_1: 8 VMS
+ SG_ Range_DSB : 63|8@0+ (0.5,0) [0|127.5] "km" Vector__XXX
+ SG_ SOC : 31|8@0+ (0.4,0) [0|100] "%" Vector__XXX
+ SG_ Speed_DSB : 7|8@0+ (0.5,0) [0|127.5] "km/h" Vector__XXX
+ SG_ Mode : 47|8@0+ (1,0) [0|7] "enum"  HMI
+ SG_ Alarms : 55|8@0+ (1,0) [0|8] "" Vector__XXX
+
+BO_ 338 HMI_to_VMS: 8 HMI
+ SG_ Ambient_temperature : 55|8@0+ (1,-40) [-40|215] "C"  VMS
+ SG_ brake_level : 23|8@0+ (1,0) [0|1] "level"  VMS
+
+BO_ 2017 BMS0_to_EMD3_PMP: 8 BMS0
+ SG_ Total_Ah_LS : 47|8@0+ (1,0) [0|255] "Ah" Vector__XXX
+ SG_ Total_Ah_MS : 39|8@0+ (1,0) [0|255] "Ah" Vector__XXX
+
+BO_ 1417 VMP4: 8 Vector__XXX
+ SG_ total_ODOMETER_byte_1 : 7|8@0+ (1,0) [0|0] "" Vector__XXX
+ SG_ total_ODOMETER_byte_2 : 15|8@0+ (1,0) [0|0] "km" Vector__XXX
+ SG_ total_ODOMETER_byte_3 : 23|8@0+ (1,0) [0|0] "" Vector__XXX

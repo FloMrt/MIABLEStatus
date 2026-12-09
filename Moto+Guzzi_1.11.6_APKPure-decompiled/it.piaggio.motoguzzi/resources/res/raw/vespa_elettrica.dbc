@@ -1,0 +1,135 @@
+VERSION ""
+
+
+NS_ : 
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BO_ 544 Dashboard_1: 8 Vector__XXX
+SG_ speedometer : 7|8@0+ (1,0) [0|0] "Km" Vector__XXX
+SG_ speed_units : 8|1@0+ (1,0) [0|1] "" Vector__XXX
+SG_ Language : 52|5@0+ (1,0) [0|0] "" Vector__XXX
+SG_ temp_units : 9|1@0+ (1,0) [0|0] "" Vector__XXX
+
+BO_ 1417 VMP4: 8 Vector__XXX
+SG_ total_ODOMETER_byte_1 : 7|8@0+ (1,0) [0|0] "" Vector__XXX
+SG_ total_ODOMETER_byte_2 : 15|8@0+ (1,0) [0|0] "km" Vector__XXX
+SG_ total_ODOMETER_byte_3 : 23|8@0+ (1,0) [0|0] "" Vector__XXX
+SG_ mileage_coupon : 46|1@0+ (1,0) [0|0] "" Vector__XXX
+SG_ ice_icon : 47|1@0+ (1,0) [0|0] "" Vector__XXX
+
+BO_ 1424 VMP5: 8 Vector__XXX
+SG_ external_temperature : 47|8@0+ (1,0) [0|0] "C/F" Vector__XXX
+SG_ battery_meter : 55|8@0+ (0.1,0) [0|0] "V" Vector__XXX
+
+BO_ 259 VMS_to_BancoTestUID: 8 VMS
+ SG_ ANG_FAR : 31|8@0+ (0.5,0) [0|100] "%"  BancoTestUID
+
+
+BO_ 193 BMS0_to_VMS_1: 8 BMS0
+ SG_ Battery_current : 23|8@0+ (2,-200) [-200|310] "A"  VMS
+ SG_ Battery_temperature : 31|8@0+ (1,-40) [-40|215] "°C"  VMS
+ SG_ Battery_voltage : 15|8@0+ (0.3,0) [0|76.5] "V"  VMS
+ SG_ SOC_master : 7|8@0+ (0.4,0) [0|100] "%"  VMS
+
+BO_ 192 BMS0_to_VMS_2: 8 BMS0
+ SG_ BMS_master_Mode : 1|2@0+ (1,0) [0|3] "enum"  VMS
+ SG_ Compatibility_Software_version_master : 60|5@0+ (1,0) [0|31] "value"  VMS
+ SG_ End_of_charge_master : 7|1@0+ (1,0) [0|1] "boolean"  VMS
+ SG_ Low_capacity_master : 23|1@0+ (1,0) [0|1] "boolean"  VMS
+ SG_ Number_of_battery_closed_master : 4|3@0+ (1,0) [0|7] "value"  VMS
+ SG_ Over_ch_current_alarm_master : 8|1@0+ (1,0) [0|1] "boolean"  VMS
+ SG_ Over_ch_current_warning_master : 9|1@0+ (1,0) [0|1] "boolean"  VMS
+ SG_ Over_charge_temper_alarm_master : 28|1@0+ (1,0) [0|1] "boolean"  VMS
+ SG_ Over_charge_temper_warning_master : 29|1@0+ (1,0) [0|1] "boolean"  VMS
+ SG_ Over_disch_current_alarm_master : 10|1@0+ (1,0) [0|1] "boolean"  VMS
+ SG_ Over_disch_current_warning_master : 11|1@0+ (1,0) [0|1] "boolean"  VMS
+ SG_ Over_discharge_temper_alarm_master : 14|1@0+ (1,0) [0|1] "boolean"  VMS
+ SG_ Over_discharge_temper_warning_master : 15|1@0+ (1,0) [0|1] "boolean"  VMS
+ SG_ Over_voltage_alarm_master : 12|1@0+ (1,0) [0|1] "boolean"  VMS
+ SG_ Over_voltage_warning_master : 13|1@0+ (1,0) [0|1] "boolean"  VMS
+ SG_ Switch_state_master : 6|2@0+ (1,0) [0|2] "enum"  VMS
+ SG_ Under_charge_temper_alarm_master : 24|1@0+ (1,0) [0|1] "boolean"  VMS
+ SG_ Under_charge_temper_warning_master : 25|1@0+ (1,0) [0|1] "boolean"  VMS
+ SG_ Under_discharge_temperature_alarm_master : 26|1@0+ (1,0) [0|1] "boolean"  VMS
+ SG_ Under_discharge_temperature_warning_master : 27|1@0+ (1,0) [0|1] "boolean"  VMS
+ SG_ Under_voltage_alarm_master : 21|1@0+ (1,0) [0|1] "boolean"  VMS
+ SG_ Under_voltage_warning_master : 22|1@0+ (1,0) [0|1] "boolean"  VMS
+ SG_ Vehicle_stop_request_master : 20|1@0+ (1,0) [0|1] "boolean"  VMS
+ SG_ Warning_Light_request_master : 30|1@0+ (1,0) [0|1] "boolean"  VMS
+ SG_ actual_internal_fault_BMS0_master : 48|1@0+ (1,0) [0|1] "booolean"  VMS
+ SG_ stored_fault_BMS0_master : 40|1@0+ (1,0) [0|1] "boolean"  VMS
+ SG_ Average_Real_capacity_master : 39|8@0+ (0.5,0) [0|127] "Ah"  VMS
+
+BO_ 512 VMS_to_HMI_1: 8 VMS
+ SG_ Alarm : 54|1@0+ (1,0) [0|1] "boolean"  HMI
+ SG_ ChargeConsumption : 15|8@0+ (1,0) [0|255] "wh/km"  HMI
+ SG_ Limitation : 52|1@0+ (1,0) [0|1] "boolean"  HMI
+ SG_ LowSOC : 40|1@0+ (1,0) [0|1] "boolean"  HMI
+ SG_ Mode : 47|3@0+ (1,0) [0|7] "enum"  HMI
+ SG_ PlugPresence : 41|1@0+ (1,0) [0|1] "boolean"  HMI
+ SG_ RechargeTime : 38|7@0+ (5,0) [0|635] "minutes"  HMI
+ SG_ ResidualRange : 63|8@0+ (0.5,0) [0|127.5] "km"  HMI
+ SG_ RunOff : 43|1@0+ (1,0) [0|1] "boolean"  HMI
+ SG_ SOC : 31|8@0+ (0.4,0) [0|100] "%"  HMI
+ SG_ TemperatureAlarm : 42|1@0+ (1,0) [0|1] "boolean"  HMI
+ SG_ UrgentAlarm : 53|1@0+ (1,0) [0|1] "boolean"  HMI
+ SG_ VehicleSpeed : 7|8@0+ (0.5,0) [0|127.5] "km/h"  HMI
+ SG_ Warning : 55|1@0+ (1,0) [0|1] "boolean"  HMI
+
+BO_ 513 VMS_to_HMI_2: 4 VMS
+ SG_ Electric_Engine_control_error : 17|2@0+ (1,0) [0|3] ""  HMI
+ SG_ Error_battery : 31|2@0+ (1,0) [0|3] ""  HMI
+ SG_ Handle_control_error : 29|2@0+ (1,0) [0|3] ""  HMI
+
+BO_ 1088 VMS_to_BMS: 4 VMS
+ SG_ EMD_Mode : 25|2@0+ (1,0) [0|2] "enum"  BMS0
+ SG_ SW_compatibity_EMD : 23|8@0+ (1,0) [0|255] ""  BMS0
+
+BO_ 338 HMI_to_VMS: 8 HMI
+ SG_ Ambient_temperature : 55|8@0+ (1,-40) [-40|215] "°C"  VMS
+ SG_ Buzzer : 27|1@0+ (1,0) [0|1] "boolean"  VMS
+ SG_ OdometerDSB : 39|16@0+ (1,0) [0|65535] "km"  VMS
+ SG_ brake_level : 19|1@0+ (1,0) [0|1] "level"  VMS
+
+BO_ 2018 BMS0_to_EMD4_PMP: 3 BMS0
+ SG_ Ah_last_Charge : 15|8@0+ (1,0) [0|255] "Ah" Vector__XXX
+
+BO_ 2017 BMS0_to_EMD3_PMP: 8 BMS0
+ SG_ Month_Last_Recharge : 15|8@0+ (1,0) [0|12] "mm" Vector__XXX
+ SG_ Year_Last_Recharge : 23|8@0+ (1,0) [0|255] "yy" Vector__XXX
+ SG_ Actual_week : 55|8@0+ (1,0) [0|52] "wk" Vector__XXX
+ SG_ Total_Ah_LS : 47|8@0+ (1,0) [0|255] "Ah" Vector__XXX
+ SG_ Total_Ah_MS : 39|8@0+ (1,0) [0|255] "Ah" Vector__XXX
+ SG_ Day_Last_Recharge : 7|8@0+ (1,0) [0|31] "gg" Vector__XXX
+
+
+

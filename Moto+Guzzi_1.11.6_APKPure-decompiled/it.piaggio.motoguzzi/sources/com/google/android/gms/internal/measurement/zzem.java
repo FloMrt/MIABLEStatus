@@ -1,0 +1,23 @@
+package com.google.android.gms.internal.measurement;
+
+import android.os.RemoteException;
+import com.google.android.gms.common.internal.Preconditions;
+
+/* JADX INFO: compiled from: com.google.android.gms:play-services-measurement-sdk-api@@22.0.1 */
+/* JADX INFO: loaded from: classes3.dex */
+final class zzem extends zzdn.zzb {
+    private final /* synthetic */ zzdn.zza zzc;
+    private final /* synthetic */ zzdn zzd;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    zzem(zzdn zzdnVar, zzdn.zza zzaVar) {
+        super(zzdnVar);
+        this.zzc = zzaVar;
+        this.zzd = zzdnVar;
+    }
+
+    @Override // com.google.android.gms.internal.measurement.zzdn.zzb
+    final void zza() throws RemoteException {
+        ((zzdc) Preconditions.checkNotNull(this.zzd.zzj)).setEventInterceptor(this.zzc);
+    }
+}

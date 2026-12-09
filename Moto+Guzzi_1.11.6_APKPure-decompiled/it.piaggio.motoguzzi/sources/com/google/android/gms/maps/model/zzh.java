@@ -1,0 +1,10 @@
+package com.google.android.gms.maps.model;
+
+/* JADX INFO: compiled from: com.google.android.gms:play-services-maps@@18.2.0 */
+/* JADX INFO: loaded from: classes3.dex */
+final class zzh {
+    public static final zzh zza = new zzh();
+
+    private zzh() {
+    }
+}

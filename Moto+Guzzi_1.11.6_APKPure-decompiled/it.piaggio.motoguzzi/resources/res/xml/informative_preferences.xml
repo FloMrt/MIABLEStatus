@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.preference.PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <PreferenceCategory
+        app:iconSpaceReserved="false"
+        app:title="@string/informative_header">
+        <Preference
+            app:iconSpaceReserved="false"
+            app:key="@string/KEY_PREF_INFORMATIVE_TERMS_CONDITIONS"
+            app:title="@string/informative_term_conditions"/>
+        <Preference
+            app:iconSpaceReserved="false"
+            app:key="@string/KEY_PREF_INFORMATIVE_PRIVACY"
+            app:title="@string/informative_privacy"/>
+        <Preference
+            app:iconSpaceReserved="false"
+            app:isPreferenceVisible="false"
+            app:key="@string/KEY_PREF_INFORMATIVE_NAVIGATOR"
+            app:title="@string/informative_navigator"/>
+    </PreferenceCategory>
+</androidx.preference.PreferenceScreen>

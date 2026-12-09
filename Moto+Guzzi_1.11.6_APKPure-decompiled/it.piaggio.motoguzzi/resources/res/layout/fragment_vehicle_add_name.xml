@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:padding="@dimen/padding_m"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <TextView
+        android:textColor="@color/text_interactive_deselected"
+        android:id="@+id/vehicle_pairing_add_name_title"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="@string/vehicle_add_name_title"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        style="@style/TextView.Medium"/>
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/vehicle_pairing_add_name_name_layout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/margin_xxl"
+        android:hint="@string/vehicle_add_name_name_field_hint"
+        app:errorEnabled="true"
+        app:layout_constraintTop_toBottomOf="@+id/vehicle_pairing_add_name_title">
+        <com.google.android.material.textfield.TextInputEditText
+            android:textStyle="bold"
+            android:id="@+id/vehicle_pairing_add_name_name_field"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:lines="1"
+            style="@style/TextView.Large"/>
+    </com.google.android.material.textfield.TextInputLayout>
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/vehicle_pairing_add_name_button_save"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="@dimen/margin_xs"
+        android:text="@string/vehicle_add_name_save_button"
+        android:layout_marginStart="@dimen/margin_xs"
+        android:layout_marginEnd="@dimen/margin_xs"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        style="@style/AppTheme.Button"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

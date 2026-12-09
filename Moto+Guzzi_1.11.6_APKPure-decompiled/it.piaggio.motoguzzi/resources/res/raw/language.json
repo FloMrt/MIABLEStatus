@@ -1,0 +1,44 @@
+[
+    {
+        "id": 56,
+        "language_code": "en",
+        "manual_url": "https://www.motoguzzi.com/app/manual",
+        "name": "English"
+    },
+    {
+        "id": 71,
+        "language_code": "fr",
+        "manual_url": "https://www.motoguzzi.com/app/manual",
+        "name": "French"
+    },
+    {
+        "id": 58,
+        "language_code": "it",
+        "manual_url": "https://www.motoguzzi.com/app/manual",
+        "name": "Italian"
+    },
+    {
+        "id": 64,
+        "language_code": "de",
+        "manual_url": "https://www.motoguzzi.com/app/manual",
+        "name": "German"
+    },
+    {
+        "id": 100,
+        "language_code": "vi",
+        "manual_url": "https://www.motoguzzi.com/app/manual",
+        "name": "Vietnamese"
+    },
+    {
+        "id": 101,
+        "language_code": "zh",
+        "manual_url": "https://www.motoguzzi.com/app/manual",
+        "name": "Chinese"
+    },
+    {
+        "id": 102,
+        "language_code": "ko",
+        "manual_url": "https://www.motoguzzi.com/app/manual",
+        "name": "Korean"
+    }
+]

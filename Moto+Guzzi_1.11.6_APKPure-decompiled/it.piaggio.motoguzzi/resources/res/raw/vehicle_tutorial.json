@@ -1,0 +1,32 @@
+[
+  {
+    "id": 420,
+    "image_asset_key": "tutorial_welcome",
+    "title_key": "add_vehicle_tutorial_welcome_title",
+    "content_key": "add_vehicle_tutorial_welcome_message"
+  },
+  {
+    "id": 418,
+    "image_asset_key": "tutorial_step_1",
+    "title_key": "add_vehicle_tutorial_step_title",
+    "content_key": "add_vehicle_tutorial_step1_message"
+  },
+  {
+    "id": 419,
+    "image_asset_key": "tutorial_step_2",
+    "title_key": "add_vehicle_tutorial_step_title",
+    "content_key": "add_vehicle_tutorial_step2_message"
+  },
+  {
+    "id": 421,
+    "image_asset_key": "tutorial_step_3",
+    "title_key": "add_vehicle_tutorial_step_title",
+    "content_key": "add_vehicle_tutorial_step3_message"
+  },
+  {
+    "id": 422,
+    "image_asset_key": "tutorial_step_4",
+    "title_key": "add_vehicle_tutorial_step_title",
+    "content_key": "add_vehicle_tutorial_step4_message"
+  }
+]

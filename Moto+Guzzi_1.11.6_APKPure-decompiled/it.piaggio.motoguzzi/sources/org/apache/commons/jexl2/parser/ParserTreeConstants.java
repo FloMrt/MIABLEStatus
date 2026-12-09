@@ -1,0 +1,56 @@
+package org.apache.commons.jexl2.parser;
+
+/* JADX INFO: loaded from: classes5.dex */
+public interface ParserTreeConstants {
+    public static final int JJTADDITIVENODE = 25;
+    public static final int JJTADDITIVEOPERATOR = 26;
+    public static final int JJTAMBIGUOUS = 3;
+    public static final int JJTANDNODE = 13;
+    public static final int JJTARRAYACCESS = 48;
+    public static final int JJTARRAYLITERAL = 39;
+    public static final int JJTASSIGNMENT = 8;
+    public static final int JJTBITWISEANDNODE = 16;
+    public static final int JJTBITWISECOMPLNODE = 31;
+    public static final int JJTBITWISEORNODE = 14;
+    public static final int JJTBITWISEXORNODE = 15;
+    public static final int JJTBLOCK = 2;
+    public static final int JJTCONSTRUCTORNODE = 47;
+    public static final int JJTDIVNODE = 28;
+    public static final int JJTEMPTYFUNCTION = 42;
+    public static final int JJTEQNODE = 17;
+    public static final int JJTERNODE = 23;
+    public static final int JJTFALSENODE = 36;
+    public static final int JJTFOREACHSTATEMENT = 6;
+    public static final int JJTFUNCTIONNODE = 44;
+    public static final int JJTGENODE = 22;
+    public static final int JJTGTNODE = 20;
+    public static final int JJTIDENTIFIER = 33;
+    public static final int JJTIFSTATEMENT = 4;
+    public static final int JJTJEXLSCRIPT = 0;
+    public static final int JJTLENODE = 21;
+    public static final int JJTLTNODE = 19;
+    public static final int JJTMAPENTRY = 41;
+    public static final int JJTMAPLITERAL = 40;
+    public static final int JJTMETHODNODE = 45;
+    public static final int JJTMODNODE = 29;
+    public static final int JJTMULNODE = 27;
+    public static final int JJTNENODE = 18;
+    public static final int JJTNOTNODE = 32;
+    public static final int JJTNRNODE = 24;
+    public static final int JJTNULLLITERAL = 34;
+    public static final int JJTNUMBERLITERAL = 37;
+    public static final int JJTORNODE = 12;
+    public static final int JJTREFERENCE = 10;
+    public static final int JJTREFERENCEEXPRESSION = 49;
+    public static final int JJTRETURNSTATEMENT = 7;
+    public static final int JJTSIZEFUNCTION = 43;
+    public static final int JJTSIZEMETHOD = 46;
+    public static final int JJTSTRINGLITERAL = 38;
+    public static final int JJTTERNARYNODE = 11;
+    public static final int JJTTRUENODE = 35;
+    public static final int JJTUNARYMINUSNODE = 30;
+    public static final int JJTVAR = 9;
+    public static final int JJTVOID = 1;
+    public static final int JJTWHILESTATEMENT = 5;
+    public static final String[] jjtNodeName = {"JexlScript", "void", "Block", "Ambiguous", "IfStatement", "WhileStatement", "ForeachStatement", "ReturnStatement", "Assignment", "Var", "Reference", "TernaryNode", "OrNode", "AndNode", "BitwiseOrNode", "BitwiseXorNode", "BitwiseAndNode", "EQNode", "NENode", "LTNode", "GTNode", "LENode", "GENode", "ERNode", "NRNode", "AdditiveNode", "AdditiveOperator", "MulNode", "DivNode", "ModNode", "UnaryMinusNode", "BitwiseComplNode", "NotNode", "Identifier", "NullLiteral", "TrueNode", "FalseNode", "NumberLiteral", "StringLiteral", "ArrayLiteral", "MapLiteral", "MapEntry", "EmptyFunction", "SizeFunction", "FunctionNode", "MethodNode", "SizeMethod", "ConstructorNode", "ArrayAccess", "ReferenceExpression"};
+}

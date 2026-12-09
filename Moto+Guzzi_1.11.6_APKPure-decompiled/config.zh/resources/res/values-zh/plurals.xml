@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="sos_widget_pending_request">
+        <item quantity="one">%s 要求</item>
+        <item quantity="other">%s 要求</item>
+    </plurals>
+</resources>

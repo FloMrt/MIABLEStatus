@@ -1,0 +1,1 @@
+{"inherit": ["../../common/ocm/cockpit.scene.json", "../assets/assets.cockpit.night.json"], "extends": ["../../common/ocm/common.json", "../../miami/schemes/normal.day.definitions.json", "../schemes/normal.day.definitions.json", "../schemes/cockpit.day.definitions.json", "../schemes/normal.night.definitions.json", "../schemes/cockpit.night.definitions.json"]}

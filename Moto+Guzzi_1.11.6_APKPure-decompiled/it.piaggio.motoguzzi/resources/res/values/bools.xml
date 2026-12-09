@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <bool name="KEY_PREF_CLOCK_SYNC_default">true</bool>
+    <bool name="KEY_PREF_FOLLOW_ME_default">true</bool>
+    <bool name="KEY_PREF_NOTIFICATION_BATTERY_ISSUE_default">true</bool>
+    <bool name="KEY_PREF_NOTIFICATION_BATTERY_TIPS_default">true</bool>
+    <bool name="KEY_PREF_NOTIFICATION_ENGINE_ISSUE_default">true</bool>
+    <bool name="KEY_PREF_NOTIFICATION_FIND_MY_BIKE_default">true</bool>
+    <bool name="KEY_PREF_NOTIFICATION_LOW_EXTERNAL_TEMP_default">true</bool>
+    <bool name="KEY_PREF_NOTIFICATION_LOW_FUEL_default">true</bool>
+    <bool name="KEY_PREF_NOTIFICATION_LOW_SOC_default">true</bool>
+    <bool name="KEY_PREF_NOTIFICATION_SERVICE_CHECK_default">true</bool>
+    <bool name="KEY_PREF_SECURE_DRIVING_default">true</bool>
+    <bool name="KEY_PREF_START_STOP_NAVI_default">true</bool>
+    <bool name="KEY_PREF_TRIP_RECORDING_default">true</bool>
+    <bool name="NAVI_PREF_AVOID_DIRT_ROUTES_default">false</bool>
+    <bool name="NAVI_PREF_AVOID_U_TURNS_default">true</bool>
+    <bool name="NAVI_PREF_AVOID_WITH_BOATS_ROUTES_default">false</bool>
+    <bool name="NAVI_PREF_AVOID_WITH_HIGHWAYS_ROUTES_default">false</bool>
+    <bool name="NAVI_PREF_AVOID_WITH_TOLL_ROUTES_default">false</bool>
+    <bool name="NAVI_PREF_AVOID_WITH_TUNNELS_ROUTES_default">false</bool>
+    <bool name="abc_action_bar_embed_tabs">true</bool>
+    <bool name="abc_config_actionMenuItemAllCaps">true</bool>
+    <bool name="config_materialPreferenceIconSpaceReserved">false</bool>
+    <bool name="enable_system_alarm_service_default">false</bool>
+    <bool name="enable_system_foreground_service_default">true</bool>
+    <bool name="enable_system_job_service_default">true</bool>
+    <bool name="mtrl_btn_textappearance_all_caps">true</bool>
+    <bool name="workmanager_test_configuration">false</bool>
+</resources>

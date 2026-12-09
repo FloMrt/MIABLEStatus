@@ -1,0 +1,115 @@
+VERSION ""
+
+
+NS_ :
+    NS_DESC_
+    CM_
+    BA_DEF_
+    BA_
+    VAL_
+    CAT_DEF_
+    CAT_
+    FILTER
+    BA_DEF_DEF_
+    EV_DATA_
+    ENVVAR_DATA_
+    SGTYPE_
+    SGTYPE_VAL_
+    BA_DEF_SGTYPE_
+    BA_SGTYPE_
+    SIG_TYPE_REF_
+    VAL_TABLE_
+    SIG_GROUP_
+    SIG_VALTYPE_
+    SIGTYPE_VALTYPE_
+    BO_TX_BU_
+    BA_DEF_REL_
+    BA_REL_
+    BA_DEF_DEF_REL_
+    BU_SG_REL_
+    BU_EV_REL_
+    BU_BO_REL_
+    SG_MUL_VAL_
+
+BS_:
+
+BU_: ECUMOT
+
+BO_ 640 Engine5: 8 EngineECU
+ SG_ TOILC_CAN : 23|8@0+ (1,-40) [-40|200] "∞C" Vector__XXX
+
+BO_ 560 DSB2: 8 DSB
+ SG_ DSB_FuelLevel_E4 : 63|4@0+ (1,0) [0|0] ""  PMP
+ SG_ DSB_FuelRange_E4 : 33|10@0+ (1,0) [0|0] "" Vector__XXX
+ SG_ MODE_UP_E4 : 55|1@0+ (1,0) [0|0] "" Vector__XXX
+
+BO_ 550 DSB2: 8 DSB
+ SG_ MODE_UP_E5 : 47|2@0+ (1,0) [0|0] "" Vector__XXX
+
+BO_ 544 DSB1: 8 DSB
+ SG_ DSB_OilAlarm_E4 : 51|1@0+ (1,0) [0|1] ""  PMP
+ SG_ DSB_OilAlarm_E5 : 52|1@0+ (1,0) [0|1] ""  PMP
+ SG_ DSB_Odometer : 7|24@0+ (1,0) [0|16777215] "km"  ECU,PMP
+ SG_ DSB_FuelRange_E5 : 2|11@0+ (1,0) [0|16777215] "km"  ECU,PMP
+ SG_ DSB_FuelLevel_E5 : 7|4@0+ (1,0) [0|16777215] "km"  ECU,PMP
+
+BO_ 260 ECU_0x104: 8 ECU
+ SG_ TRACLEVEL_E5 : 7|4@0+ (1,0) [0|15] ""  Vector__XXX
+ SG_ APRC_STATO_E5 : 9|2@0+ (1,0) [0|3] ""  Vector__XXX
+ 
+BO_ 384 APRC1: 8 Vector__XXX
+ SG_ APRC_STATO_E4 : 21|2@0+ (1,0) [0|0] "" Vector__XXX
+ SG_ TRACLEVEL_E4 : 7|4@0+ (1,0) [0|0] "" Vector__XXX
+
+BO_ 512 ECU2: 8 Vector__XXX
+ SG_ MIU_IDMODELV : 23|8@0+ (1,0) [0|255] ""  ABS
+ SG_ battery_voltage_TOILC : 15|8@0+ (1,0) [0|0] "" Vector__XXX
+ SG_ VBATC : 47|8@0+ (0.1,0) [0|0] "" Vector__XXX
+
+BO_ 608 ABS1: 8 Vector__XXX
+ SG_ WHEEL_SPEED_REAR : 23|16@0+ (0.01,0) [0|0] "" Vector__XXX
+ SG_ front_speed : 7|16@0+ (0.01,0) [0|0] "" Vector__XXX
+
+BO_ 609 ABS2: 8 Vector__XXX
+ SG_ ABSmap : 7|4@0+ (1,0) [0|0] "" Vector__XXX
+
+BO_ 256 ECU1: 8 ECUMOT
+ SG_ consumometro : 23|8@0+ (0.2,0) [0|0] "" Vector__XXX
+ SG_ engine_speed : 31|16@0+ (1,0) [0|0] "" Vector__XXX
+ SG_ Warning_Lamp : 46|1@0+ (1,0) [0|0] "" Vector__XXX
+ SG_ MIL : 43|2@0+ (1,0) [0|0] "" Vector__XXX
+ SG_ URGENT_Service_E5 : 47|1@0+ (1,0) [0|0] "" Vector__XXX
+ SG_ URGENT_Service_E4 : 48|1@0+ (1,0) [0|0] "" Vector__XXX
+ SG_ sensore_folle : 7|4@0+ (1,0) [0|0] "" Vector__XXX
+
+BO_ 1537 PMP1: 8 Vector__XXX
+ SG_ GAS : 7|8@0+ (1,0) [0|0] "" Vector__XXX
+ SG_ WHEELRATIO : 55|16@0+ (0.001,0) [0|0] "" Vector__XXX
+
+
+BO_ 1792 macaddress: 8 Vector__XXX
+ SG_ B0 : 7|8@0+ (1,0) [0|0] "" Vector__XXX
+ SG_ B1 : 15|8@0+ (1,0) [0|0] "" Vector__XXX
+ SG_ B2 : 23|8@0+ (1,0) [0|0] "" Vector__XXX
+ SG_ B3 : 31|8@0+ (1,0) [0|0] "" Vector__XXX
+ SG_ B4 : 39|8@0+ (1,0) [0|0] "" Vector__XXX
+ SG_ B5 : 47|8@0+ (1,0) [0|0] "" Vector__XXX
+ SG_ B6 : 55|8@0+ (1,0) [0|0] "" Vector__XXX
+ SG_ B7 : 63|8@0+ (1,0) [0|0] "" Vector__XXX
+
+BA_DEF_  "BusType" STRING ;
+BA_DEF_ BU_  "NodeLayerModules" STRING ;
+BA_DEF_ BU_  "ECU" STRING ;
+BA_DEF_ BU_  "CANoeJitterMax" INT 0 0;
+BA_DEF_ BU_  "CANoeJitterMin" INT 0 0;
+BA_DEF_ BU_  "CANoeDrift" INT 0 0;
+BA_DEF_ BU_  "CANoeStartDelay" INT 0 0;
+BA_DEF_DEF_  "BusType" "";
+BA_DEF_DEF_  "NodeLayerModules" "";
+BA_DEF_DEF_  "ECU" "";
+BA_DEF_DEF_  "CANoeJitterMax" 0;
+BA_DEF_DEF_  "CANoeJitterMin" 0;
+BA_DEF_DEF_  "CANoeDrift" 0;
+BA_DEF_DEF_  "CANoeStartDelay" 0;
+
+

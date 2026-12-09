@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.preference.PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <SwitchPreferenceCompat
+        app:defaultValue="@bool/KEY_PREF_START_STOP_NAVI_default"
+        app:iconSpaceReserved="false"
+        app:key="@string/KEY_PREF_START_STOP_NAVI"
+        app:singleLineTitle="false"
+        app:title="@string/settings_user_start_stop_navi"/>
+    <com.piaggio.bike.ui.settings.PreferenceLongSummary app:summary="@string/settings_user_start_stop_navi_summary"/>
+</androidx.preference.PreferenceScreen>

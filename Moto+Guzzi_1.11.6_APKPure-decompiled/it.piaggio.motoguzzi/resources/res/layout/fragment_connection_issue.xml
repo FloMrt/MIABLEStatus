@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.LinearLayoutCompat xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="@dimen/margin_l"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <TextView
+        android:textSize="@dimen/text_size_sp_xxl"
+        android:textStyle="bold"
+        android:textColor="@android:color/black"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/connect_vehicle_fail_title_screen"/>
+    <TextView
+        android:textSize="@dimen/text_size_sp_l"
+        android:textColor="@android:color/black"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/margin_m"
+        android:text="@string/connect_vehicle_fail_message_screen"/>
+    <TextView
+        android:textSize="@dimen/text_size_sp_l"
+        android:textColor="@android:color/black"
+        android:id="@+id/tv_connect_vehicle_fail_guide"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="@dimen/margin_xl"
+        android:text="@string/connect_vehicle_fail_guide1_screen"/>
+</androidx.appcompat.widget.LinearLayoutCompat>

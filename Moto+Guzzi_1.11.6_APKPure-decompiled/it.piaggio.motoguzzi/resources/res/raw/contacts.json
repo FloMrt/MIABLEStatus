@@ -1,0 +1,234 @@
+[
+    {
+        "id": 478,
+        "country": "at",
+        "contacts_url": "https://www.motoguzzi.com/at_DE/Kontakt/",
+        "customer_service_phone_number": null,
+        "road_assistance_phone_number": null,
+        "road_assistance_abroad_phone_number": null
+    },
+    {
+        "id": 474,
+        "country": "be",
+        "contacts_url": "https://www.motoguzzi.com/be_BE/customercare/customercare/",
+        "customer_service_phone_number": "00800 12233700",
+        "road_assistance_phone_number": "0800 811 68",
+        "road_assistance_abroad_phone_number": "0032 2 541 90 08"
+    },
+    {
+        "id": 480,
+        "country": "ca",
+        "contacts_url": "https://www.motoguzzi.com/ca_EN/customer-care/",
+        "customer_service_phone_number": "1-212-380-4400",
+        "road_assistance_phone_number": "0800 811 68",
+        "road_assistance_abroad_phone_number": "0032 2 541 90 08"
+    },
+    {
+        "id": 476,
+        "country": "hr",
+        "contacts_url": "https://www.motoguzzi.com/hr_HR/customer-care/",
+        "customer_service_phone_number": "+385 (0)21 406 600",
+        "road_assistance_phone_number": "0800 811 68",
+        "road_assistance_abroad_phone_number": "0032 2 541 90 08"
+    },
+    {
+        "id": 469,
+        "country": "fr",
+        "contacts_url": "https://www.motoguzzi.com/fr_FR/customercare/customercare/",
+        "customer_service_phone_number": "00 800122337 00",
+        "road_assistance_phone_number": "0805 54 0654",
+        "road_assistance_abroad_phone_number": "0033 1 41 85 85 21"
+    },
+    {
+        "id": 470,
+        "country": "de",
+        "contacts_url": "https://www.motoguzzi.com/de_DE/kundenservice/",
+        "customer_service_phone_number": "00800-12 23 37 00",
+        "road_assistance_phone_number": "0800 4722 355",
+        "road_assistance_abroad_phone_number": "0049 89 55987 8440"
+    },
+    {
+        "id": 477,
+        "country": "gr",
+        "contacts_url": "https://www.motoguzzi.com/gr_GR/customercare/customercare/",
+        "customer_service_phone_number": "210-7572100",
+        "road_assistance_phone_number": "+30 210 34 97 031",
+        "road_assistance_abroad_phone_number": "0049 89 55987 8440"
+    },
+    {
+        "id": 468,
+        "country": "it",
+        "contacts_url": "https://www.motoguzzi.com/it_IT/servizioClienti/servizioClienti/",
+        "customer_service_phone_number": "800122337",
+        "road_assistance_phone_number": "800 700 616",
+        "road_assistance_abroad_phone_number": "0039 02 58 24 58 00"
+    },
+    {
+        "id": 475,
+        "country": "nl",
+        "contacts_url": "https://www.motoguzzi.com/nl_NL/customercare/customercare/",
+        "customer_service_phone_number": "00800 122 33700",
+        "road_assistance_phone_number": "0800 020 2547",
+        "road_assistance_abroad_phone_number": "0031 (0) 570783736"
+    },
+    {
+        "id": 481,
+        "country": "00",
+        "contacts_url": "https://www.motoguzzi.com/en_EN/customer-care/",
+        "customer_service_phone_number": "00800 122 33700",
+        "road_assistance_phone_number": "0800 020 2547",
+        "road_assistance_abroad_phone_number": "0031 (0) 570783736"
+    },
+    {
+        "id": 471,
+        "country": "es",
+        "contacts_url": "https://www.motoguzzi.com/es_ES/customercare/servizioClienti/",
+        "customer_service_phone_number": "00 800 12233 700",
+        "road_assistance_phone_number": "900814150",
+        "road_assistance_abroad_phone_number": "0034 91 514 14 55"
+    },
+    {
+        "id": 472,
+        "country": "gb",
+        "contacts_url": "https://www.motoguzzi.com/uk_EN/customercare/customercare/",
+        "customer_service_phone_number": "00 80081829800",
+        "road_assistance_phone_number": "0800 587 06 71",
+        "road_assistance_abroad_phone_number": "00 44 (0)161 9332913"
+    },
+    {
+        "id": 479,
+        "country": "us",
+        "contacts_url": "https://www.motoguzzi.com/us_EN/customercare/contacts/",
+        "customer_service_phone_number": "1-212-380-4400",
+        "road_assistance_phone_number": "0800 587 06 71",
+        "road_assistance_abroad_phone_number": "00 44 (0)161 9332913"
+    },
+    {
+        "id": 566,
+        "country": "au",
+        "contacts_url": "https://www.motoguzzi.com/au_EN/contactus/",
+        "customer_service_phone_number": null,
+        "road_assistance_phone_number": null,
+        "road_assistance_abroad_phone_number": null
+    },
+    {
+        "id": 668,
+        "country": "bg",
+        "contacts_url": "https://www.motoguzzi.com/bg_BG/customercare/customercare/",
+        "customer_service_phone_number": "+359 (0)2 892 13 35",
+        "road_assistance_phone_number": "0800 587 06 71",
+        "road_assistance_abroad_phone_number": "00 44 (0)161 9332913"
+    },
+    {
+        "id": 674,
+        "country": "cn",
+        "contacts_url": "https://www.motoguzzi.com/en_EN/customer-care/",
+        "customer_service_phone_number": "+852-23850181",
+        "road_assistance_phone_number": "0800 587 06 71",
+        "road_assistance_abroad_phone_number": "00 44 (0)161 9332913"
+    },
+    {
+        "id": 565,
+        "country": "cz",
+        "contacts_url": "https://www.motoguzzi.com/cz_CS/customercare/customercare/",
+        "customer_service_phone_number": "+852-23850181",
+        "road_assistance_phone_number": "0800 587 06 71",
+        "road_assistance_abroad_phone_number": "00 44 (0)161 9332913"
+    },
+    {
+        "id": 672,
+        "country": "fi",
+        "contacts_url": "https://motoguzzinordic.com/fi",
+        "customer_service_phone_number": "+852-23850181",
+        "road_assistance_phone_number": "0800 587 06 71",
+        "road_assistance_abroad_phone_number": "00 44 (0)161 9332913"
+    },
+    {
+        "id": 673,
+        "country": "hk",
+        "contacts_url": "https://www.motoguzzi.com/hk_ZH/customercare/customercare/",
+        "customer_service_phone_number": "+852-23850181",
+        "road_assistance_phone_number": "0800 587 06 71",
+        "road_assistance_abroad_phone_number": "00 44 (0)161 9332913"
+    },
+    {
+        "id": 669,
+        "country": "kr",
+        "contacts_url": "https://www.motoguzzi.com/kr_KO/customer-care/",
+        "customer_service_phone_number": "82231412422",
+        "road_assistance_phone_number": "0800 587 06 71",
+        "road_assistance_abroad_phone_number": "00 44 (0)161 9332913"
+    },
+    {
+        "id": 570,
+        "country": "my",
+        "contacts_url": "https://www.motoguzzi.com/my_EN/customercare/",
+        "customer_service_phone_number": "012-2098172",
+        "road_assistance_phone_number": "0800 587 06 71",
+        "road_assistance_abroad_phone_number": "00 44 (0)161 9332913"
+    },
+    {
+        "id": 569,
+        "country": "nz",
+        "contacts_url": "https://www.motoguzzi.com/nz_EN/customercare/customercare/",
+        "customer_service_phone_number": "012-2098172",
+        "road_assistance_phone_number": "0800 587 06 71",
+        "road_assistance_abroad_phone_number": "00 44 (0)161 9332913"
+    },
+    {
+        "id": 567,
+        "country": "ph",
+        "contacts_url": "https://www.motoguzzi.com/ph_EN/contactus/",
+        "customer_service_phone_number": "63 997 172 4495",
+        "road_assistance_phone_number": "0800 587 06 71",
+        "road_assistance_abroad_phone_number": "00 44 (0)161 9332913"
+    },
+    {
+        "id": 563,
+        "country": "pt",
+        "contacts_url": "https://www.motoguzzi.com/pt_PT/customer-care/",
+        "customer_service_phone_number": "63 997 172 4495",
+        "road_assistance_phone_number": "0800 587 06 71",
+        "road_assistance_abroad_phone_number": "00 44 (0)161 9332913"
+    },
+    {
+        "id": 670,
+        "country": "sg",
+        "contacts_url": "https://www.motoguzzi.com/sg_EN/customercare/customercare/",
+        "customer_service_phone_number": "65 6295 6393",
+        "road_assistance_phone_number": "0800 587 06 71",
+        "road_assistance_abroad_phone_number": "00 44 (0)161 9332913"
+    },
+    {
+        "id": 671,
+        "country": "se",
+        "contacts_url": "https://www.motoguzzi.com/se_SV/customercare/customercare/",
+        "customer_service_phone_number": "1-212-380-4400",
+        "road_assistance_phone_number": "0800 587 06 71",
+        "road_assistance_abroad_phone_number": "00 44 (0)161 9332913"
+    },
+    {
+        "id": 564,
+        "country": "ch",
+        "contacts_url": "https://www.motoguzzi.com/ch_DE/kontakt/",
+        "customer_service_phone_number": "41 56 202 00 00",
+        "road_assistance_phone_number": "0800 587 06 71",
+        "road_assistance_abroad_phone_number": "00 44 (0)161 9332913"
+    },
+    {
+        "id": 568,
+        "country": "tw",
+        "contacts_url": "https://www.motoguzzi.com/tw_EN/customer-care/",
+        "customer_service_phone_number": "+886 2 2792 4208",
+        "road_assistance_phone_number": "02 279 4208",
+        "road_assistance_abroad_phone_number": "00 44 (0)161 9332913"
+    },
+    {
+        "id": 667,
+        "country": "th",
+        "contacts_url": "https://www.motoguzzi.com/th_TH/customer-care/",
+        "customer_service_phone_number": "+66 2 262 0888",
+        "road_assistance_phone_number": "02 279 4208",
+        "road_assistance_abroad_phone_number": "00 44 (0)161 9332913"
+    }
+]

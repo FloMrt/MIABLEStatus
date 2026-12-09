@@ -1,0 +1,148 @@
+VERSION ""
+
+
+NS_ : 
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: TPM ABS CAV DSB ECU PMP SCU LCDAS IMU HDL GPS FCW
+
+BO_ 784 TPM_0x310: 8 TPM
+ SG_ TPM_PressureF : 7|8@0+ (20,0) [0|5100] "mbar"  DSB
+ SG_ TPM_PressureR : 15|8@0+ (20,0) [0|5100] "mbar"  DSB
+ SG_ TPM_TemperatureF : 23|8@0+ (1,-50) [-50|205] "°C"  DSB
+ SG_ TPM_TemperatureR : 31|8@0+ (1,-50) [-50|205] "°C"  DSB
+
+BO_ 608 ABS_0x260: 8 ABS
+ SG_ ABS_VehicleSpeedF : 7|16@0+ (0.01,0) [0|500] "km/h"  ECU
+ SG_ ABS_VehicleSpeedR : 23|16@0+ (0.01,0) [0|500] "km/h"  ECU
+
+BO_ 609 ABS_0x261: 8 ABS
+ SG_ ABS_ABSLevel : 7|4@0+ (1,0) [1|4] ""  DSB
+ SG_ ABS_BrakePressureF : 15|16@0- (0.0153,0) [-41.9985|425.003] "Bar"  ECU
+
+BO_ 628 ABS_0x274: 8 ABS
+ SG_ ABS_LeanAngle : 0|16@1+ (0.00549,-179) [-179|179] "deg" Vector__XXX
+ SG_ Reserved : 16|16@1+ (1,0) [0|0] "" Vector__XXX
+
+BO_ 544 DSB_0x220: 8 DSB
+ SG_ DSB_HighLamp : 50|1@0+ (1,0) [0|1] ""  PMP
+
+BO_ 546 DSB_0x222: 8 DSB
+ SG_ DSB_FuelLevel : 7|4@0+ (1,0) [0|15] "Notch"  PMP
+ SG_ DSB_AirTemperature : 23|8@0+ (1,-40) [-40|215] "°C"  PMP
+
+BO_ 256 ECU_0x100: 8 ECU
+ SG_ ECU_GearInfo : 7|4@0+ (1,0) [0|15] ""  DSB,ABS
+ SG_ ECU_VehicleSpeed : 3|12@0+ (0.25,0) [0|1023] "km/h"  DSB
+ SG_ ECU_FuelConsumption : 23|8@0+ (0.2,0) [0|51] "km/l"  DSB
+ SG_ ECU_EngineSpeed : 31|16@0+ (1,0) [0|65535] "RPM"  DSB,ABS
+ SG_ ECU_ECUAlarm : 47|2@0+ (1,0) [0|2] ""  DSB
+ SG_ ECU_MIAlarm : 43|2@0+ (1,0) [0|3] ""  DSB
+
+BO_ 258 ECU_0x102: 8 ECU
+ SG_ ECU_BrakeRear : 5|1@0+ (1,0) [0|1] ""  DSB
+ SG_ ECU_TipOver : 12|1@0+ (1,0) [0|1] ""  DSB
+
+BO_ 260 ECU_0x104: 8 ECU
+ SG_ ECU_ATCLevel : 7|4@0+ (1,0) [0|15] ""  DSB
+ SG_ ECU_AWCLevel : 3|4@0+ (1,0) [0|15] ""  DSB
+ SG_ ECU_AEMLevel : 23|4@0+ (1,0) [0|4] ""  DSB
+ SG_ ECU_AEBLevel : 19|4@0+ (1,0) [0|15] ""  DSB
+ SG_ ECU_ASCLevel : 55|4@0+ (1,0) [0|0] "" Vector__XXX
+ SG_ ECU_ATCLamp : 9|2@0+ (1,0) [0|3] ""  DSB
+
+BO_ 262 ECU_0x106: 8 ECU
+ SG_ ECU_CMELS : 39|16@0- (0.1,0) [-300|1000] "Nm"  DSB
+
+BO_ 276 ECU_0x114: 8 ECU
+ SG_ ECU_TC_SLIP_LP : 23|16@0- (0.1,0) [0|0] "%"  PMP
+
+BO_ 512 ECU_0x200: 8 ECU
+ SG_ ECU_EngineTemperature : 7|8@0+ (1,-40) [-40|215] "°C"  DSB
+ SG_ ECU_OilTemperature : 15|8@0+ (1,-40) [-40|215] "°C"  DSB
+ SG_ ECU_BatteryVoltage : 47|8@0+ (0.1,0) [0|25.5] "V"  DSB
+
+BO_ 1537 ECU_0x601: 8 ECU
+ SG_ ECU_Trottle : 7|8@0+ (1,0) [0|100] "%"  PMP
+
+BO_ 736 GPS_0x2E0: 8 GPS
+ SG_ GPS_Latitude : 7|32@0- (1e-07,0) [-90|90] "deg"  PMP
+ SG_ GPS_Longitude : 39|32@0- (1e-07,0) [-180|180] "deg"  PMP
+
+BO_ 738 GPS_0x2E2: 8 GPS
+ SG_ GPS_Fix : 62|1@0+ (1,0) [0|1] "[0-1]"  PMP
+
+BO_ 740 GPS_0x2E4: 8 GPS
+ SG_ GPS_Altitude : 23|16@0+ (0.1,-600) [-600|5953.5] "m"  PMP
+ SG_ GPS_Heading : 39|12@0+ (0.1,0) [0|360] "deg"  PMP
+
+BO_ 630 IMU_0x276: 8 IMU
+ SG_ IMU_LongitudinalAcc : 0|12@1+ (0.00254,-5.20192) [-5.20192|5.19938] "g"  ABS
+
+BO_ 1541 CBC_LapTime: 8 Vector__XXX
+ SG_ actualLapTime : 7|16@0+ (0.00762939,0) [0|500] "s" Vector__XXX
+ SG_ lastLapTime : 23|16@0+ (0.00762939,0) [0|500] "s" Vector__XXX
+ SG_ lapTrigger : 32|1@0+ (1,0) [0|0] "bool" Vector__XXX
+
+BO_ 1536 PMP_0x600: 8 PMP
+ SG_ PMP_CBCStatus : 7|4@0+ (1,0) [0|15] ""  DSB
+
+BO_ 372 IMU_0x174: 8 IMU
+ SG_ IMU_Ay : 32|16@1+ (0.000127465,-4.1768) [-4.1768|4.1765] "g"  ABS
+
+BO_ 376 IMU_0x178: 8 IMU
+ SG_ IMU_Ax : 32|16@1+ (0.000127465,-4.1768) [-4.1768|4.1765] "g"  ABS
+
+BO_ 380 IMU_0x17C: 8 IMU
+ SG_ IMU_Az : 32|16@1+ (0.000127465,-4.1768) [-4.1768|4.1765] "g"  ABS
+
+BO_ 544 DSB_0x220: 8 DSB
+ SG_ DSB_Odometer : 7|24@0+ (1,0) [0|16777215] "km"  ABS,ECU,PMP
+ SG_ DSB_ActivePage : 39|8@0+ (1,0) [0|255] ""  PMP
+ SG_ DSB_OilAlarm : 52|1@0+ (1,0) [0|1] ""  PMP
+
+BO_ 768 DSB_0x300: 8 DSB
+ SG_ DSB_CruiseUp : 15|1@0+ (1,0) [0|1] ""  ECU
+ SG_ DSB_CruiseDown : 13|1@0+ (1,0) [0|1] ""  ECU
+ SG_ DSB_CruiseSet : 11|1@0+ (1,0) [0|1] ""  ECU
+ SG_ DSB_RidingMode : 9|1@0+ (1,0) [0|1] ""  PMP
+ SG_ DSB_ModeU : 31|1@0+ (1,0) [0|1] ""  DSB
+ SG_ DSB_ModeD : 29|1@0+ (1,0) [0|1] ""  DSB
+ SG_ DSB_ModeL : 27|1@0+ (1,0) [0|1] ""  DSB
+ SG_ DSB_ModeR : 25|1@0+ (1,0) [0|1] ""  DSB
+ SG_ DSB_ModeS : 39|1@0+ (1,0) [0|1] ""  DSB
+ SG_ DSB_CommandU : 63|1@0+ (1,0) [0|0] ""  ECU
+ SG_ DSB_CommandD : 61|1@0+ (1,0) [0|0] ""  ECU
+
+
+
+

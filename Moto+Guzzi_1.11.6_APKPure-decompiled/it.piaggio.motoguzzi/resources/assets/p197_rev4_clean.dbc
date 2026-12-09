@@ -1,0 +1,70 @@
+VERSION ""
+
+
+NS_ : 
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: BMS DSB VMS BancoTest PMP3
+
+BO_ 259 VMS_to_BancoTestUID: 8 VMS
+ SG_ UID_Torque : 7|8@0+ (0.1,10) [-10|20] "Nm"  BancoTest
+ SG_ UID_KnobPosition : 31|8@0+ (0.5,0) [0|100] "%"  BancoTest
+
+BO_ 193 BMS_to_VMS_1: 8 BMS
+ SG_ Battery_current : 23|8@0+ (1,-100) [-100|155] "A"  VMS
+ SG_ Battery_temperature : 31|8@0+ (1,-40) [-40|215] "C"  VMS
+ SG_ Battery_voltage : 15|8@0+ (0.3,0) [0|76.5] "V"  VMS
+
+BO_ 192 BMS_to_VMS_2: 8 BMS
+ SG_ Average_Real_capacity : 39|8@0+ (0.5,0) [0|127] "Ah"  VMS
+
+BO_ 512 VMS_to_DSB_1: 8 VMS
+ SG_ ChargeConsumption : 15|8@0+ (1,0) [0|255] "wh/km"  DSB
+ SG_ Range_DSB : 63|8@0+ (0.5,0) [0|127.5] "km"  DSB
+ SG_ SOC : 31|8@0+ (0.4,0) [0|100] "%"  DSB
+ SG_ Speed_DSB : 7|8@0+ (0.5,0) [0|127.5] "km/h"  DSB
+
+BO_ 1088 VMS_to_BMS: 4 VMS
+ SG_ SW_compatibity_VMS_BMS : 23|8@0+ (1,0) [0|255] ""  BMS
+
+BO_ 338 DSB_to_VMS: 8 DSB
+ SG_ Ambient_temperature : 63|8@0+ (1,-40) [-40|215] "C"  VMS
+ SG_ OdometerDSB : 39|24@0+ (1,0) [0|199999] "km"  VMS
+
+BO_ 1681 DIAG_BMS_to_VMS3_PMP: 8 BMS
+ SG_ Total_Ah_LS : 47|8@0+ (1,0) [0|255] "Ah"  VMS
+ SG_ Total_Ah_MS : 39|8@0+ (1,0) [0|255] "Ah"  VMS
+
+BO_ 544 DSB2: 8 DSB
+ SG_ units_SELECTION : 15|8@0+ (1,0) [0|1] "" Vector__XXX
+
+

@@ -1,0 +1,56 @@
+VERSION ""
+
+
+NS_ :
+    NS_DESC_
+    CM_
+    BA_DEF_
+    BA_
+    VAL_
+    CAT_DEF_
+    CAT_
+    FILTER
+    BA_DEF_DEF_
+    EV_DATA_
+    ENVVAR_DATA_
+    SGTYPE_
+    SGTYPE_VAL_
+    BA_DEF_SGTYPE_
+    BA_SGTYPE_
+    SIG_TYPE_REF_
+    VAL_TABLE_
+    SIG_GROUP_
+    SIG_VALTYPE_
+    SIGTYPE_VALTYPE_
+    BO_TX_BU_
+    BA_DEF_REL_
+    BA_REL_
+    BA_DEF_DEF_REL_
+    BU_SG_REL_
+    BU_EV_REL_
+    BU_BO_REL_
+    SG_MUL_VAL_
+
+BS_:
+
+BU_: ECU DSB PMP3 TPMS EXTERNAL_TEST_EQU
+
+BO_ 288 Engine1: 8 ECU
+ SG_ RPM : 15|16@0+ (1,0) [0|65534] "RPM" Vector__XXX
+ SG_ ANG_FAR : 31|8@0+ (0.4,0) [0|100] "%" Vector__XXX
+
+BO_ 304 Engine3: 8 ECU
+ SG_ FUEL_CONSUMPTION : 31|8@0+ (0.05,0) [0|12.5] "l/h" Vector__XXX
+ SG_ ASRINFO : 63|8@0+ (1,0) [0|4] "V" Vector__XXX
+
+BO_ 384 Engine2: 8 ECU
+ SG_ TH2OC : 23|8@0+ (1,-40) [0|214] "C" Vector__XXX
+ SG_ battery_meter : 39|8@0+ (0.1,0) [0|25.4] "V" Vector__XXX
+
+BO_ 608 DSB2: 8 DSB
+ SG_ front_speed : 7|16@0+ (1,0) [0|255] "km/h OR mi/h)" Vector__XXX
+ SG_ WHEEL_SPEED_REAR : 23|16@0+ (0.01,0) [0|65534] "km/h" Vector__XXX
+
+BO_ 256 Engine4: 8 ECU
+ SG_ oil_mil_EngineL : 47|8@0+ (1,0) [0|3] "0-2;3-6" Vector__XXX
+ SG_ URGENT_Service : 55|8@0+ (1,0) [0|1] "1" Vector__XXX

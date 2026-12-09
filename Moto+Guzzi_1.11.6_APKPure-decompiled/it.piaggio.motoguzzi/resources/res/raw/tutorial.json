@@ -1,0 +1,20 @@
+[
+  {
+    "id": 420,
+    "image_asset_key": "ph_onboarding_01",
+    "title_key": "tutorial_page_1_title",
+    "content_key": "tutorial_page_1_content"
+  },
+  {
+    "id": 418,
+    "image_asset_key": "ph_onboarding_02",
+    "title_key": "tutorial_page_2_title",
+    "content_key": "tutorial_page_2_content"
+  },
+  {
+    "id": 419,
+    "image_asset_key": "ph_onboarding_03",
+    "title_key": "tutorial_page_3_title",
+    "content_key": "tutorial_page_3_content"
+  }
+]

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.preference.PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <PreferenceCategory
+        app:iconSpaceReserved="false"
+        app:key="@string/NAVI_PREF_CAT_INSTALLED_LANGUAGES"
+        app:title="@string/navigator_settings_installed_languages_header"/>
+    <PreferenceCategory
+        app:iconSpaceReserved="false"
+        app:key="@string/NAVI_PREF_CAT_AVAILABLE_LANGUAGES"
+        app:title="@string/navigator_settings_available_languages_header"/>
+</androidx.preference.PreferenceScreen>

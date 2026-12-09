@@ -1,0 +1,263 @@
+[
+  {
+    "id": "75",
+    "code": "au",
+    "legal_url": "http://app.motoguzzi.com/terms-conditions",
+    "privacy_url": "https://www.motoguzzi.com/privacy-policy/",
+    "dealer_locator_website": null,
+    "manual_url": "https://www.motoguzzi.com/app/manual",
+    "name": "Australia"
+  },
+  {
+    "id": "66",
+    "code": "at",
+    "legal_url": "http://app.motoguzzi.com/terms-conditions",
+    "privacy_url": "https://www.motoguzzi.com/privacy-policy/",
+    "dealer_locator_website": null,
+    "manual_url": "https://www.motoguzzi.com/app/manual",
+    "name": "Austria"
+  },
+  {
+    "id": "70",
+    "code": "be",
+    "legal_url": "http://app.motoguzzi.com/terms-conditions",
+    "privacy_url": "https://www.motoguzzi.com/privacy-policy/",
+    "dealer_locator_website": null,
+    "manual_url": "https://www.motoguzzi.com/app/manual",
+    "name": "Belgium"
+  },
+  {
+    "id": "88",
+    "code": "bg",
+    "legal_url": "http://app.motoguzzi.com/terms-conditions",
+    "privacy_url": "https://www.motoguzzi.com/privacy-policy/",
+    "dealer_locator_website": null,
+    "manual_url": "https://www.motoguzzi.com/app/manual",
+    "name": "Bulgaria"
+  },
+  {
+    "id": "67",
+    "code": "ca",
+    "legal_url": "http://app.motoguzzi.com/terms-conditions",
+    "privacy_url": "https://www.motoguzzi.com/privacy-policy/",
+    "dealer_locator_website": null,
+    "manual_url": "https://www.motoguzzi.com/app/manual",
+    "name": "Canada"
+  },
+  {
+    "id": "85",
+    "code": "cn",
+    "legal_url": "http://app.motoguzzi.com/terms-conditions",
+    "privacy_url": "https://www.motoguzzi.com/privacy-policy/",
+    "dealer_locator_website": "https://www.motoguzzi.com/motoguzzi/EN/en/home.countries",
+    "manual_url": "https://www.motoguzzi.com/app/manual",
+    "name": "China"
+  },
+  {
+    "id": "64",
+    "code": "hr",
+    "legal_url": "http://app.motoguzzi.com/terms-conditions",
+    "privacy_url": "https://www.motoguzzi.com/privacy-policy/",
+    "dealer_locator_website": null,
+    "manual_url": "https://www.motoguzzi.com/app/manual",
+    "name": "Croatia"
+  },
+  {
+    "id": "74",
+    "code": "cz",
+    "legal_url": "http://app.motoguzzi.com/terms-conditions",
+    "privacy_url": "https://www.motoguzzi.com/privacy-policy/",
+    "dealer_locator_website": null,
+    "manual_url": "https://www.motoguzzi.com/app/manual",
+    "name": "Czech Republic"
+  },
+  {
+    "id": "92",
+    "code": "fi",
+    "legal_url": "http://app.motoguzzi.com/terms-conditions",
+    "privacy_url": "https://www.motoguzzi.com/privacy-policy/",
+    "dealer_locator_website": "https://www.motoguzzi.com/motoguzzi/EN/en/home.countries",
+    "manual_url": "https://www.motoguzzi.com/app/manual",
+    "name": "Finland"
+  },
+  {
+    "id": "69",
+    "code": "fr",
+    "legal_url": "http://app.motoguzzi.com/terms-conditions",
+    "privacy_url": "https://www.motoguzzi.com/privacy-policy/",
+    "dealer_locator_website": null,
+    "manual_url": "https://www.motoguzzi.com/app/manual",
+    "name": "France"
+  },
+  {
+    "id": "61",
+    "code": "de",
+    "legal_url": "http://app.motoguzzi.com/terms-conditions",
+    "privacy_url": "https://www.motoguzzi.com/privacy-policy/",
+    "dealer_locator_website": null,
+    "manual_url": "https://www.motoguzzi.com/app/manual",
+    "name": "Germany"
+  },
+  {
+    "id": "65",
+    "code": "gr",
+    "legal_url": "http://app.motoguzzi.com/terms-conditions",
+    "privacy_url": "https://www.motoguzzi.com/privacy-policy/",
+    "dealer_locator_website": null,
+    "manual_url": "https://www.motoguzzi.com/app/manual",
+    "name": "Greece"
+  },
+  {
+    "id": "93",
+    "code": "hk",
+    "legal_url": "http://app.motoguzzi.com/terms-conditions",
+    "privacy_url": "https://www.motoguzzi.com/privacy-policy/",
+    "dealer_locator_website": "https://www.motoguzzi.com/motoguzzi/EN/en/home.countries",
+    "manual_url": "https://www.motoguzzi.com/app/manual",
+    "name": "Hong Kong"
+  },
+  {
+    "id": "50",
+    "code": "it",
+    "legal_url": "http://app.motoguzzi.com/terms-conditions",
+    "privacy_url": "https://www.motoguzzi.com/privacy-policy/",
+    "dealer_locator_website": null,
+    "manual_url": "https://www.motoguzzi.com/app/manual",
+    "name": "Italy"
+  },
+  {
+    "id": "89",
+    "code": "kr",
+    "legal_url": "http://app.motoguzzi.com/terms-conditions",
+    "privacy_url": "https://www.motoguzzi.com/privacy-policy/",
+    "dealer_locator_website": null,
+    "manual_url": "https://www.motoguzzi.com/app/manual",
+    "name": "Korea"
+  },
+  {
+    "id": "79",
+    "code": "my",
+    "legal_url": "http://app.motoguzzi.com/terms-conditions",
+    "privacy_url": "https://www.motoguzzi.com/privacy-policy/",
+    "dealer_locator_website": null,
+    "manual_url": "https://www.motoguzzi.com/app/manual",
+    "name": "Malaysia"
+  },
+  {
+    "id": "63",
+    "code": "nl",
+    "legal_url": "http://app.motoguzzi.com/terms-conditions",
+    "privacy_url": "https://www.motoguzzi.com/privacy-policy/",
+    "dealer_locator_website": null,
+    "manual_url": "https://www.motoguzzi.com/app/manual",
+    "name": "Netherlands"
+  },
+  {
+    "id": "78",
+    "code": "nz",
+    "legal_url": "http://app.motoguzzi.com/terms-conditions",
+    "privacy_url": "https://www.motoguzzi.com/privacy-policy/",
+    "dealer_locator_website": null,
+    "manual_url": "https://www.motoguzzi.com/app/manual",
+    "name": "New Zealand"
+  },
+  {
+    "id": "68",
+    "code": "00",
+    "legal_url": "http://app.motoguzzi.com/terms-conditions",
+    "privacy_url": "https://www.motoguzzi.com/privacy-policy/",
+    "dealer_locator_website": "https://www.motoguzzi.com/motoguzzi/EN/en/home.countries",
+    "manual_url": "https://www.motoguzzi.com/app/manual",
+    "name": "Other Countries"
+  },
+  {
+    "id": "76",
+    "code": "ph",
+    "legal_url": "http://app.motoguzzi.com/terms-conditions",
+    "privacy_url": "https://www.motoguzzi.com/privacy-policy/",
+    "dealer_locator_website": null,
+    "manual_url": "https://www.motoguzzi.com/app/manual",
+    "name": "Philippines"
+  },
+  {
+    "id": "72",
+    "code": "pt",
+    "legal_url": "http://app.motoguzzi.com/terms-conditions",
+    "privacy_url": "https://www.motoguzzi.com/privacy-policy/",
+    "dealer_locator_website": null,
+    "manual_url": "https://www.motoguzzi.com/app/manual",
+    "name": "Portugal"
+  },
+  {
+    "id": "90",
+    "code": "sg",
+    "legal_url": "http://app.motoguzzi.com/terms-conditions",
+    "privacy_url": "https://www.motoguzzi.com/privacy-policy/",
+    "dealer_locator_website": null,
+    "manual_url": "https://www.motoguzzi.com/app/manual",
+    "name": "Singapore"
+  },
+  {
+    "id": "62",
+    "code": "es",
+    "legal_url": "http://app.motoguzzi.com/terms-conditions",
+    "privacy_url": "https://www.motoguzzi.com/privacy-policy/",
+    "dealer_locator_website": null,
+    "manual_url": "https://www.motoguzzi.com/app/manual",
+    "name": "Spain"
+  },
+  {
+    "id": "91",
+    "code": "se",
+    "legal_url": "http://app.motoguzzi.com/terms-conditions",
+    "privacy_url": "https://www.motoguzzi.com/privacy-policy/",
+    "dealer_locator_website": "https://www.motoguzzi.com/se_SV/dealer/",
+    "manual_url": "https://www.motoguzzi.com/app/manual",
+    "name": "Sweden"
+  },
+  {
+    "id": "73",
+    "code": "ch",
+    "legal_url": "http://app.motoguzzi.com/terms-conditions",
+    "privacy_url": "https://www.motoguzzi.com/privacy-policy/",
+    "dealer_locator_website": null,
+    "manual_url": "https://www.motoguzzi.com/app/manual",
+    "name": "Switzerland"
+  },
+  {
+    "id": "77",
+    "code": "tw",
+    "legal_url": "http://app.motoguzzi.com/terms-conditions",
+    "privacy_url": "https://www.motoguzzi.com/privacy-policy/",
+    "dealer_locator_website": null,
+    "manual_url": "https://www.motoguzzi.com/app/manual",
+    "name": "Taiwan"
+  },
+  {
+    "id": "87",
+    "code": "th",
+    "legal_url": "http://app.motoguzzi.com/terms-conditions",
+    "privacy_url": "https://www.motoguzzi.com/privacy-policy/",
+    "dealer_locator_website": null,
+    "manual_url": "https://www.motoguzzi.com/app/manual",
+    "name": "Thailand"
+  },
+  {
+    "id": "51",
+    "code": "gb",
+    "legal_url": "http://app.motoguzzi.com/terms-conditions",
+    "privacy_url": "https://www.motoguzzi.com/privacy-policy/",
+    "dealer_locator_website": null,
+    "manual_url": "https://www.motoguzzi.com/app/manual",
+    "name": "United Kingdom"
+  },
+  {
+    "id": "52",
+    "code": "us",
+    "legal_url": "http://app.motoguzzi.com/terms-conditions",
+    "privacy_url": "https://www.motoguzzi.com/privacy-policy/",
+    "dealer_locator_website": null,
+    "manual_url": "https://www.motoguzzi.com/app/manual",
+    "name": "United States"
+  }
+]
