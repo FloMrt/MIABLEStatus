@@ -9,7 +9,6 @@ link) still needs to be verified**
 
 | What | Path |
 |---|---|
-
 | Decompiled **Android APK 1.11.6** (`it.piaggio.motoguzzi`, jadx sources) | `./Moto+Guzzi_1.11.6_APKPure-decompiled/it.piaggio.motoguzzi/sources/` |
 | Android manifest / resources | `./Moto+Guzzi_1.11.6_APKPure-decompiled/it.piaggio.motoguzzi/resources/AndroidManifest.xml` |
 | Extracted iOS app bundle | `/home/flo/Téléchargements/mgapp/Payload/MotoGuzzi.app/` (binary `MotoGuzzi`, arm64 Mach-O, **FairPlay-encrypted __TEXT** — string literals/UUIDs NOT readable statically; only `__LINKEDIT` symbols are, e.g. `DQPMP2Manager`, `BTRouterCommand`, `PMP2`, `_bmia`, ObjC imports `CBCentralManager`/`CBUUID`/CoreBluetooth) |
@@ -59,7 +58,7 @@ link) still needs to be verified**
    | `05 04 00` | 6-byte answer, then `0x70` + `00 01 01 03 02 00 00 01 01 01 04 02 00 FF` |
    | `0x70` (`C0 44 51 00 70 0A …`) | `0x01` (empty) |
    | `0x02` | `0x06` (empty), then `0x10` (empty) |
-   | `0x11` | `0x23` + `01 00`, then `0x28` + 407-byte CAN-signal subscription → **ready** |
+   | `0x11` | `0x23` + `01 00`, then `0x28` + 299-byte CAN-signal subscription (V85TT list, `Cobo.structuredSubscribePayload`) → **ready** |
    | `C0 80 …` (CAN data, ~4×/s) | — |
 
 3. After init: the vehicle streams `C0 80 …` CAN frames (16-bit signals big-endian, ordered as
@@ -80,7 +79,7 @@ writes are write *requests*; `maximumUpdateValueLength ≥ 128` for the 0x28 fra
 `CoboBtClassicService` 16-byte variant: MIA→`FF …c0 c1 c2 c3…` (seed at offsets 6–9), reply
 `FF 00×5 k0 k1 k2 k3 00×5 cs` with the **FEDE mask** (`k3 = c2 ^ 0x45`) and checksum
 `cs = (int8(c0)+255+int8(c1)+int8(c2)+int8(k3)) & 0xFF` — Verified against the decompiled Moto Guzzi 1.11.6 APK
-(`CocoUtils.java` MASK = `{70, 69, 68, 69}` = FEDE).
+(`CoboUtils.java` MASK = `{70, 69, 68, 69}` = FEDE).
 
 ## Open questions (V85TT specifics)
 
@@ -99,22 +98,27 @@ writes are write *requests*; `maximumUpdateValueLength ≥ 128` for the 0x28 fra
    - *Fake-MIA capture (Phase A)*: the official MG app's reply **is** the expected layout — 16 B
      APK-style confirms A; 23 B key+tail confirms B and harvests the MG tail (→ `Cobo.gtsKeyReplyTail`).
    - *OTA sniffing*: shows the reply the real box accepts, unfiltered.
-3. ~~**The `0x28` signal list**~~ **Resolved from the APK**: regenerated from
+2. ~~**The `0x28` signal list**~~ **Resolved from the APK**: regenerated from
    `resources/res/raw/motoguzzi_v85.dbc` (12 `BO_` frames, 37 signals, rate 250 ms) — see
    `Cobo.structuredSubscribePayload` (299 B). The capture mode's data-link mirror can still
    diff the MG app's own 0x28 for confirmation.
-4. **Answer-request prefix** on the V85TT: probably `06 00 00` (same as its challenge) — detection
+3. **Answer-request prefix** on the V85TT: probably `06 00 00` (same as its challenge) — detection
    is intentionally flexible (`xx yy 00`, raw bytes always logged).
-5. ~~**`0x27` read IDs**~~ **Resolved from the APK**: the MG app only sends `READ_SW_VERSION`
+4. ~~**`0x27` read IDs**~~ **Resolved from the APK**: the MG app only sends `READ_SW_VERSION`
    (`FF 06`) per session (`PMP2DashboardConnector.onConnection`); `readIDs` updated accordingly.
 
 ## Other BLE profiles found in the Android APK (for other models / legacy)
 
 | Profile | Advertised name | Service | Notify char | Write char | Source |
 |---|---|---|---|---|---|
-| **Cobo / BT-ROUTER (V85TT, confirmed)** | `BT-ROUTER` | `24839AC4-8D7E-515C-AA42-267340CF2339` | `1734594A-…-DD5243059A57` | `9B00ACE7-…-AAEE0A26E1A3` | `com/dquid/cobolibrary/CoboUtils.java` + vesnavi |
+| **Cobo / BT-ROUTER (V85TT, confirmed)** | `BT-ROUTER` | `24839AC4-8D7E-515C-AA42-267340CF2339` | `1734594A-B8E7-515C-AA42-267340CF2339` (on-device) | `9B00ACE7-…-AAEE0A26E1A3` | `com/dquid/cobolibrary/CoboUtils.java` + vesnavi |
 | PMP3 (Hella MIA, e.g. some models) | `PMP3*` / `NOPAIR*` | `00001815-…-00805F9B34FB` | `00002A5A-…` | `00002A56-…` | `com/hella/pmp3lib/BLE.java:146-148`, `PMP3DashboardConnector.onScanResult` |
 | dquid legacy "DQIO" box | `DQIO` (+16-char serial classic), mfg `0xBBBB` w/ pairwise-swapped 16B serial | `88FE7F19-B739-4029-909B-38A74465DD7B` | `85279D3F-…-09C40F0D935A` | `85279D3F-…-09C40F0D935B` (16 B zero-padded) | `com/dquid/sdk/core/BluetoothLEService.java:43-46` |
+
+Note: the APK's `FIRST_CHARACTERISTIC_UUD` constant (`CoboUtils.java:11`) is
+`1734594A-B8E7-5B1A-B6B1-DD5243059A57`, which differs from the notify characteristic observed
+on-device on the V85TT (`1734594A-B8E7-515C-AA42-267340CF2339`); the service and write
+characteristics match in both.
 
 ## This app (build & run)
 
@@ -131,8 +135,8 @@ xtool dev run --usb --udid 00008130-000E21C23601001C       # sign + install + ve
     `structuredSubscribePayload` (GTS list)/`0x27` reads, `CoboKeyFetch` (challenge→reply→answer
     state machine, model-agnostic detection), `CoboServerSession` (answer request → init dance →
     CAN data, stall retry/proceedWithoutInit logic)
-  - `BLEManager.swift` — CoreBluetooth central (scanner, GATT table, key link: 23-B reply written
-    without response, 6-B answer saved) **+ peripheral role**: advertises the Cobo service after
+  - `BLEManager.swift` — CoreBluetooth central (scanner, GATT table, key link: 16-B APK-format
+    reply written without response, 6-B answer saved) **+ peripheral role**: advertises the Cobo service after
     the answer, handles the vehicle's connection, ATT write responses, flow-controlled
     indications, init watchdog (2 s quiet → resend ×2 → key-link stall reset → proceed without
     engine data), CAN frame logging (throttled), 10 s answer-request watchdog, rejection backoff
@@ -148,8 +152,9 @@ xtool dev run --usb --udid 00008130-000E21C23601001C       # sign + install + ve
   body, the vehicle's `CBCentral` crosses via a `nonisolated(unsafe)` slot.
 - Protocol layer verified against the reference: `Cobo.swift` compiled on the host Swift toolchain
   and checked byte-for-byte against vesnavi's captured vectors — key formula 7/7 (incl. the
-  V85TT challenge `18 d9 21 81` → `9F 41 FF 64`), all DQ frames (0x70/0x01/0x06/0x10/0x23/0x27
-  checksums), 0x28 frames `C1/D0/D1/E2` 128/128/128/34 B, session dance r1–r7.
+  vesnavi GTS example challenge `18 d9 21 81` → `9F 41 FF 64`), all DQ frames (0x70/0x01/0x06/0x10/0x23/0x27
+  checksums), 0x28 frames `C1/D0/D1/E2` 128/128/128/34 B (vesnavi's 407-B GTS vector — this app's
+  299-B V85TT payload frames as `C1/D0/E1` 128/128/53), session dance r1–r7.
 
 
 ### Ground-truth capture — two ways (in order of practicality)
